@@ -5,5 +5,5 @@ LilycoveCity_House4_Text_MysteriesAtBottomOfSea:: @ 818BEE8
 
 LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis:: @ 818BF4E
 	.string "There's a deep underwater trench\n"
-	.string "between MOSSDEEP and SOOTOPOLIS.\p"
+	.string "between Petilia Policastro and Botricello.\p"
 	.string "That's what someone told me, anyway.$"

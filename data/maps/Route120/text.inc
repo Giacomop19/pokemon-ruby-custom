@@ -32,8 +32,8 @@ Route120_Text_1719D4:: @ 81719D4
 Route120_Text_171A40:: @ 8171A40
 	.string "STEVEN: I see...\n"
 	.string "Your battle style is intriguing.\p"
-	.string "Your POKéMON have obviously grown\n"
-	.string "since I first met you in DEWFORD.\p"
+	.string "Your POKéMON have obviously grown since\n"
+	.string "I first met you in Steccato di Cutro.\p"
 	.string "I'd like you to have this\n"
 	.string "DEVON SCOPE.\p"
 	.string "Who knows, there may be other\n"
@@ -61,7 +61,7 @@ Text_UseDevonScopeMonAttacked:: @ 8171BF6
 
 Route120_Text_171C5E:: @ 8171C5E
 	.string "ROUTE 120\n"
-	.string "{0x7B} FORTREE CITY$"
+	.string "{0x7B} Passo Vecchio$"
 
 Route120_Text_171C77:: @ 8171C77
 	.string "{0x7C} ROUTE 121\n"

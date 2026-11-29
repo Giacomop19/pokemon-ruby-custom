@@ -1,6 +1,6 @@
 SootopolisCity_House3_Text_WallaceHasManyFansDoYou:: @ 818FB36
 	.string "You're a POKéMON TRAINER, aren't you?\p"
-	.string "SOOTOPOLIS's GYM LEADER WALLACE has\n"
+	.string "Botricello's GYM LEADER WALLACE has\n"
 	.string "many fans.\l"
 	.string "Do you have any?$"
 
@@ -17,4 +17,4 @@ SootopolisCity_House3_Text_TrainerFanClubWasWild:: @ 818FC1A
 	.string "Dedicated fans come over from even\n"
 	.string "KANTO and JOHTO.\p"
 	.string "It was really wild when I went to the\n"
-	.string "TRAINER FAN CLUB in LILYCOVE.$"
+	.string "TRAINER FAN CLUB in Al Gesù.$"

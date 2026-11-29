@@ -4,8 +4,9 @@ DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:: @ 8174BA5
 	.string "POKéMON and the family.$"
 
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:: @ 8174C0D
-	.string "I came from the large port of SLATEPORT\n"
-	.string "CITY when I married my husband here.\p"
+	.string "I came from the large port of Petilia\n"
+	.string "Policastro when I married my husband\l"
+	.string "here.\p"
 	.string "Life goes by slowly on this little\n"
 	.string "island. But being surrounded by the\l"
 	.string "beautiful sea - that's happiness, too.$"

@@ -2,7 +2,7 @@ gLandmarkName_FlowerShop::
 	.string "FLOWER SHOP$"
 
 gLandmarkName_PetalburgWoods::
-	.string "PETALBURG WOODS$"
+	.string "Papanice Woods$"
 
 gLandmarkName_MrBrineysCottage::
 	.string "MR. BRINEY'S COTTAGE$"
@@ -14,13 +14,13 @@ gLandmarkName_SeashoreHouse::
 	.string "SEASHORE HOUSE$"
 
 gLandmarkName_SlateportBeach::
-	.string "SLATEPORT BEACH$"
+	.string "Petilia Policastro BEACH$"
 
 gLandmarkName_CyclingRoad::
 	.string "CYCLING ROAD$"
 
 gLandmarkName_NewMauville::
-	.string "NEW MAUVILLE$"
+	.string "New Isola$"
 
 gLandmarkName_TrickHouse::
 	.string "TRICK HOUSE$"

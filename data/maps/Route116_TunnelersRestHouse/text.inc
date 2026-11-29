@@ -11,7 +11,7 @@ Route116_TunnelersRestHouse_Text_192F33:: @ 8192F33
 
 Route116_TunnelersRestHouse_Text_193049:: @ 8193049
 	.string "There's a man digging his way to\n"
-	.string "VERDANTURF all by his lonesome.\l"
+	.string "Cirò all by his lonesome.\l"
 	.string "He's desperate to get through.\p"
 	.string "He says that if he digs little by little\n"
 	.string "without using machines, he won't\l"
@@ -19,13 +19,14 @@ Route116_TunnelersRestHouse_Text_193049:: @ 8193049
 	.string "the natural environment.$"
 
 Route116_TunnelersRestHouse_Text_193135:: @ 8193135
-	.string "To get to VERDANTURF without using\n"
-	.string "this TUNNEL, you'd have to cross the\l"
-	.string "sea to DEWFORD, sail on to SLATEPORT,\l"
-	.string "then travel through MAUVILLE.$"
+	.string "To get to Cirò without using this TUNNEL,\n"
+	.string "you'd have to cross the sea to Steccato\l"
+	.string "di Cutro, sail on to Petilia Policastro,\l"
+	.string "then travel through Isola di Capo\l"
+	.string "Rizzuto.$"
 
 Route116_TunnelersRestHouse_Text_1931C1:: @ 81931C1
-	.string "Did you hear? The TUNNEL to VERDANTURF\n"
+	.string "Did you hear? The TUNNEL to Cirò\n"
 	.string "has gone through!\p"
 	.string "Sometimes, if you hope strongly enough,\n"
 	.string "dreams do come true.$"

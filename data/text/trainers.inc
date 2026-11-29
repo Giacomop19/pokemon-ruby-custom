@@ -351,7 +351,7 @@ Route105_Text_1B8D23:: @ 81B8D23
 Route105_Text_1B8D45:: @ 81B8D45
 	.string "Why is the sea blue?\p"
 	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "Petilia Policastro, but I forgot.$"
 
 Route105_Text_1B8D99:: @ 81B8D99
 	.string "My body feels lighter in the water.\n"
@@ -482,14 +482,14 @@ Route107_Text_1B9477:: @ 81B9477
 
 Route107_Text_1B94C8:: @ 81B94C8
 	.string "Do you know a little town called\n"
-	.string "DEWFORD?$"
+	.string "Steccato di Cutro?$"
 
 Route107_Text_1B94F2:: @ 81B94F2
 	.string "I hate this!$"
 
 Route107_Text_1B94FF:: @ 81B94FF
 	.string "A weird saying is getting really\n"
-	.string "trendy at DEWFORD HALL.$"
+	.string "trendy at Steccato di Cutro HALL.$"
 
 Route107_Text_1B9538:: @ 81B9538
 	.string "Did you want to battle me?\n"
@@ -610,7 +610,7 @@ Route109_Text_1B9AEB:: @ 81B9AEB
 
 Route109_Text_1B9B11:: @ 81B9B11
 	.string "I've laid anchor in ports around the\n"
-	.string "world, but SLATEPORT's the best.$"
+	.string "world, but Petilia Policastro's the best.$"
 
 Route109_Text_1B9B57:: @ 81B9B57
 	.string "You're the best!$"
@@ -2307,7 +2307,7 @@ Route121_Text_1BF9A1:: @ 81BF9A1
 	.string "This isn't what I meant!$"
 
 Route121_Text_1BF9BA:: @ 81BF9BA
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
+	.string "I'm going to a CONTEST in Al Gesù.\p"
 	.string "My POKéMON should have no problem\n"
 	.string "sweeping the MASTER CLASS.$"
 
@@ -2722,7 +2722,7 @@ Route125_Text_1C10FB:: @ 81C10FB
 
 Route125_Text_1C110C:: @ 81C110C
 	.string "Whew...\n"
-	.string "Which way is it to MOSSDEEP CITY?$"
+	.string "Which way is it to Petilia Policastro?$"
 
 Route125_Text_1C1136:: @ 81C1136
 	.string "How would you like to take on the\n"
@@ -2811,14 +2811,14 @@ Route126_Text_1C15D8:: @ 81C15D8
 
 Route126_Text_1C1627:: @ 81C1627
 	.string "This towering white mountain of rock\n"
-	.string "is SOOTOPOLIS CITY.$"
+	.string "is Botricello.$"
 
 Route126_Text_1C1660:: @ 81C1660
 	.string "I was done in?$"
 
 Route126_Text_1C166F:: @ 81C166F
 	.string "I can't find the entrance to\n"
-	.string "SOOTOPOLIS. Where could it be?$"
+	.string "Botricello. Where could it be?$"
 
 Route126_Text_1C16AB:: @ 81C16AB
 	.string "Ufufufufu!\n"
@@ -2903,15 +2903,16 @@ Route127_Text_1C1AA0:: @ 81C1AA0
 	.string "The tangle tango! Hahaha, snarl!$"
 
 Route127_Text_1C1AE2:: @ 81C1AE2
-	.string "What I learned at DEWFORD's POKéMON\n"
-	.string "GYM, I will put into practice here.$"
+	.string "What I learned at Steccato di Cutro's\n"
+	.string "POKéMON GYM, I will put into practice\l"
+	.string "here.$"
 
 Route127_Text_1C1B2A:: @ 81C1B2A
 	.string "I was swamped!$"
 
 Route127_Text_1C1B39:: @ 81C1B39
-	.string "BRAWLY, DEWFORD's GYM LEADER, used\n"
-	.string "to train with a guy named BRUNO in\l"
+	.string "BRAWLY, Steccato di Cutro's GYM LEADER,\n"
+	.string "used to train with a guy named BRUNO in\l"
 	.string "KANTO, I've heard.$"
 
 Route127_Text_1C1B92:: @ 81C1B92
@@ -2928,7 +2929,7 @@ Route127_Text_1C1BEC:: @ 81C1BEC
 	.string "because of their darker color.$"
 
 Route128_Text_1C1C67:: @ 81C1C67
-	.string "EVER GRANDE CITY is still a long ways\n"
+	.string "Capocolonna is still a long ways\n"
 	.string "away...$"
 
 Route128_Text_1C1C95:: @ 81C1C95
@@ -2941,13 +2942,13 @@ Route128_Text_1C1CC3:: @ 81C1CC3
 
 Route128_Text_1C1D02:: @ 81C1D02
 	.string "I'm still feeling good. I'll keep on\n"
-	.string "swimming to EVER GRANDE CITY.$"
+	.string "swimming to Capocolonna.$"
 
 Route128_Text_1C1D45:: @ 81C1D45
 	.string "I've yet to taste my first victory...$"
 
 Route128_Text_1C1D6B:: @ 81C1D6B
-	.string "I'll eventually reach EVER GRANDE CITY\n"
+	.string "I'll eventually reach Capocolonna\n"
 	.string "where I can eventually win...$"
 
 Route128_Text_1C1DB0:: @ 81C1DB0
@@ -3000,7 +3001,7 @@ Route128_Text_1C2060:: @ 81C2060
 	.string "than you!$"
 
 Route128_Text_1C2090:: @ 81C2090
-	.string "I want to visit EVER GRANDE, so I\n"
+	.string "I want to visit Capocolonna, so I\n"
 	.string "caught myself a POKéMON that knows\l"
 	.string "the move WATERFALL to crest the falls.$"
 
@@ -3010,7 +3011,7 @@ Route128_Text_1C20FC:: @ 81C20FC
 Route128_Text_1C210D:: @ 81C210D
 	.string "Awww, phooey!\p"
 	.string "My POKéMON know WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "I don't have the Botricello GYM BADGE!$"
 
 Route129_Text_1C2161:: @ 81C2161
 	.string "This is my first triathlon.\n"
@@ -3154,7 +3155,7 @@ Route131_Text_1C2918:: @ 81C2918
 	.string "worked together...$"
 
 Route131_Text_1C2950:: @ 81C2950
-	.string "RELI: The people of PACIFIDLOG are\n"
+	.string "RELI: The people of Tufolo are\n"
 	.string "together with the sea and POKéMON from\l"
 	.string "the time they are born.$"
 
@@ -3171,10 +3172,10 @@ Route131_Text_1C2A20:: @ 81C2A20
 	.string "we still couldn't win...$"
 
 Route131_Text_1C2A5D:: @ 81C2A5D
-	.string "IAN: You know how PACIFIDLOG is\n"
+	.string "IAN: You know how Tufolo is\n"
 	.string "a floating town?\p"
 	.string "So, wherever there is the sea, that's\n"
-	.string "a part of PACIFIDLOG!$"
+	.string "a part of Tufolo!$"
 
 Route131_Text_1C2ACA:: @ 81C2ACA
 	.string "IAN: If you have two POKéMON, we'll\n"
@@ -3288,8 +3289,8 @@ Route133_Text_1C305F:: @ 81C305F
 	.string "You're stunningly cool!$"
 
 Route133_Text_1C307E:: @ 81C307E
-	.string "I'd like to go back to FORTREE, but I've\n"
-	.string "grown to like this place, too.$"
+	.string "I'd like to go back to Passo Vecchio, but\n"
+	.string "I've grown to like this place, too.$"
 
 Route134_Text_1C30C6:: @ 81C30C6
 	.string "Even those POKéMON that can swim are\n"

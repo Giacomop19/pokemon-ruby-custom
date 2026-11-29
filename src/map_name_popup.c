@@ -90,7 +90,7 @@ void HideMapNamePopup(void)
     if (FuncIsActiveTask(Task_MapNamePopup))
     {
         Menu_LoadStdFrameGraphics();
-        Menu_EraseWindowRect(0, 0, 13, 3);
+        Menu_EraseWindowRect(0, 0, gTasks[sTaskId].data[4], 3);
         REG_BG0VOFS = 0;
         DestroyTask(sTaskId);
     }
@@ -98,10 +98,19 @@ void HideMapNamePopup(void)
 
 void DrawMapNamePopup(void)
 {
-    u8 name[20];
+    u8 name[MAP_SECTION_NAME_LENGTH];
+    u8 width;
+    u8 right;
 
     Menu_LoadStdFrameGraphicsOverrideStyle(0);
     GetMapSectionName(name, gMapHeader.regionMapSectionId, 0);
-    Menu_DrawStdWindowFrame(0, 0, 13, 3);
-    MenuPrint_Centered(name, 1, 1, 0x60);
+    width = GetStringWidthInMenuWindow(name);
+    right = (width + 7) / 8 + 1;
+    if (right < 13)
+        right = 13;
+    if (gTasks[sTaskId].data[4] > right)
+        Menu_EraseWindowRect(0, 0, gTasks[sTaskId].data[4], 3);
+    gTasks[sTaskId].data[4] = right;
+    Menu_DrawStdWindowFrame(0, 0, right, 3);
+    MenuPrint_Centered(name, 1, 1, (right - 1) * 8);
 }

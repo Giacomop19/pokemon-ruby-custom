@@ -129,7 +129,7 @@ BattleTower_Lobby_Text_1A78B7:: @ 81A78B7
 	.string "Oh...\n"
 	.string "Sorry we disturbed you.\p"
 	.string "Please give us an interview the next\n"
-	.string "time you visit the BATTLE TOWER.$"
+	.string "time you visit Gioia Tauro.$"
 
 BattleTower_Lobby_Text_1A791B:: @ 81A791B
 	.string "Well, of course!\p"
@@ -170,7 +170,7 @@ gTVBravoTrainerBattleTowerText1:: @ 81A7B93
 	.string "Yeah!\n"
 	.string "It's BRAVO TRAINER time!\p"
 	.string "Today, we're going to profile {STR_VAR_1},\n"
-	.string "who took the BATTLE TOWER challenge!\p"
+	.string "who took the Gioia Tauro challenge!\p"
 	.string "For the challenge, {STR_VAR_1} entered one\n"
 	.string "wicked {STR_VAR_2}.$"
 

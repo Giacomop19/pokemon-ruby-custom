@@ -1,7 +1,7 @@
 SootopolisCity_Gym_1F_Text_GymGuideAdvice:: @ 818E8A5
 	.string "Yo! How's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "SOOTOPOLIS's GYM LEADER WALLACE is\n"
+	.string "Botricello's GYM LEADER WALLACE is\n"
 	.string "a master of WATER-type POKéMON.\p"
 	.string "And, to get to WALLACE, an icy floor\n"
 	.string "will hamper your progress...\p"
@@ -73,7 +73,7 @@ SootopolisCity_Gym_B1F_Text_ConniePostBattle:: @ 818ED2B
 SootopolisCity_Gym_1F_Text_BridgetIntro:: @ 818ED91
 	.string "The POKéMON GYM of the highest level\n"
 	.string "in the HOENN region...\p"
-	.string "That's the SOOTOPOLIS GYM.$"
+	.string "That's the Botricello GYM.$"
 
 SootopolisCity_Gym_1F_Text_BridgetDefeat:: @ 818EDE8
 	.string "What a high level you are!$"
@@ -125,7 +125,7 @@ SootopolisCity_Gym_1F_Text_WallaceIntro:: @ 818F0CA
 	.string "Allow me to formally introduce\n"
 	.string "myself.\p"
 	.string "I am WALLACE.\n"
-	.string "The GYM LEADER of SOOTOPOLIS.\p"
+	.string "The GYM LEADER of Botricello.\p"
 	.string "There's something about you...\n"
 	.string "A difference in your demeanor.\p"
 	.string "I think I sense that in you.\p"
@@ -173,7 +173,7 @@ SootopolisCity_Gym_1F_Text_WallacePostBattle:: @ 818F4D7
 	.string "for the ultimate destination.\p"
 	.string "The POKéMON LEAGUE.\p"
 	.string "Travel to the easternmost reaches\n"
-	.string "of HOENN, to the island EVER GRANDE.\l"
+	.string "of HOENN, to the island Capocolonna.\l"
 	.string "The POKéMON LEAGUE is there.$"
 
 SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:: @ 818F5B4
@@ -181,12 +181,12 @@ SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:: @ 818F5B4
 	.string "obtain in HOENN.\p"
 	.string "If you wish to challenge the POKéMON\n"
 	.string "LEAGUE, you must obtain the last\l"
-	.string "BADGE from the GYM in FORTREE.$"
+	.string "BADGE from the GYM in Passo Vecchio.$"
 
 SootopolisCity_Gym_1F_Text_GymStatue:: @ 818F649
-	.string "SOOTOPOLIS CITY POKéMON GYM$"
+	.string "Botricello POKéMON GYM$"
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:: @ 818F665
-	.string "SOOTOPOLIS CITY POKéMON GYM\p"
+	.string "Botricello POKéMON GYM\p"
 	.string "WALLACE'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

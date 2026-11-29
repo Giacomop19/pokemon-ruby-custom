@@ -1,8 +1,8 @@
 DewfordTown_Gym_Text_GymGuideAdvice:: @ 8174D98
 	.string "Hey, how's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "DEWFORD's GYM LEADER BRAWLY commands\n"
-	.string "FIGHTING-type POKéMON.\p"
+	.string "Steccato di Cutro's GYM LEADER BRAWLY\n"
+	.string "commands FIGHTING-type POKéMON.\p"
 	.string "Going against him with NORMAL-type\n"
 	.string "POKéMON is asking for trouble.\p"
 	.string "FIGHTING POKéMON will lay a serious\n"
@@ -61,7 +61,7 @@ DewfordTown_Gym_Text_LauraPostBattle:: @ 8175117
 
 DewfordTown_Gym_Text_BrawlyIntro:: @ 8175182
 	.string "I'm BRAWLY!\n"
-	.string "DEWFORD's GYM LEADER!\p"
+	.string "Steccato di Cutro's GYM LEADER!\p"
 	.string "I've been churned in the rough waves\n"
 	.string "of these parts, and I've grown tough\l"
 	.string "in the pitch-black cave!\p"
@@ -99,9 +99,9 @@ DewfordTown_Gym_Text_BrawlyPostBattle:: @ 8175412
 	.string "among TRAINERS one day!$"
 
 DewfordTown_Gym_Text_GymStatue:: @ 8175477
-	.string "DEWFORD TOWN POKéMON GYM$"
+	.string "Steccato di Cutro POKéMON GYM$"
 
 DewfordTown_Gym_Text_GymStatueCertified:: @ 8175490
-	.string "DEWFORD TOWN POKéMON GYM\p"
+	.string "Steccato di Cutro POKéMON GYM\p"
 	.string "BRAWLY'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

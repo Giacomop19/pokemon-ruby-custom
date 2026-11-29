@@ -1012,8 +1012,8 @@ static const u8 gItemDescription_SootSack[] = _(
 
 static const u8 gItemDescription_BasementKey[] = _(
     "The key for NEW\n"
-    "MAUVILLE beneath\n"
-    "MAUVILLE CITY.");
+    "Isola di Capo Rizzuto beneath\n"
+    "Isola di Capo Rizzuto.");
 
 static const u8 gItemDescription_AcroBike[] = _(
     "A folding bicycle\n"

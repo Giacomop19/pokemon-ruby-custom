@@ -1,6 +1,6 @@
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:: @ 818E483
-	.string "MOSSDEEP has mainly sunny weather,\n"
-	.string "and its winds are stable.\p"
+	.string "Petilia Policastro has mainly sunny\n"
+	.string "weather, and its winds are stable.\p"
 	.string "It's an ideal location for launching\n"
 	.string "rockets.$"
 

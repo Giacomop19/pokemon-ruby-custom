@@ -21,7 +21,7 @@ DewfordTown_House2_Text_ExplainSilkScarf:: @ 8176055
 
 DewfordTown_House2_Text_BrawlySoCool:: @ 81760C8
 	.string "Wow, you bothered to cross the sea\n"
-	.string "to visit DEWFORD?\p"
+	.string "to visit Steccato di Cutro?\p"
 	.string "Did you maybe come here because you\n"
 	.string "heard about BRAWLY?\p"
 	.string "He's so cool...\n"

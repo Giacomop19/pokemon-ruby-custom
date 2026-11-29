@@ -46,7 +46,7 @@ UnknownString_81B52B0: @ 81B52B0
 	.string "Fufufu... Finally, I can realize my\n"
 	.string "grand design...\p"
 	.string "Come on, crew!\n"
-	.string "It's SLATEPORT next!$"
+	.string "It's Petilia Policastro next!$"
 
 UnknownString_81B53AB: @ 81B53AB
 	.string "Oh, no...\n"
@@ -74,7 +74,7 @@ UnknownString_81B5540: @ 81B5540
 	.string "becalmed the raging KYOGRE...\l"
 	.string "It is the BLUE ORB you bear.\p"
 	.string "That BLUE ORB was found buried inside\n"
-	.string "the CAVE OF ORIGIN in SOOTOPOLIS...\p"
+	.string "the CAVE OF ORIGIN in Botricello...\p"
 	.string "There is perhaps a link between\n"
 	.string "KYOGRE and the CAVE OF ORIGIN...$"
 

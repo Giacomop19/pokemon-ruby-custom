@@ -331,18 +331,18 @@ gTextStoryteller_Story20Text:: @ 81AFCBE
 	.string "bounced in ROULETTE!$"
 
 gTextStoryteller_Story21Title:: @ 81AFD44
-	.string "The BATTLE TOWER Challenger$"
+	.string "The Gioia Tauro Challenger$"
 
 gTextStoryteller_Story21Action:: @ 81AFD60
-	.string "Took the BATTLE TOWER challenge$"
+	.string "Took the Gioia Tauro challenge$"
 
 gTextStoryteller_Story21Text:: @ 81AFD80
 	.string "This is a tale of a TRAINER\n"
 	.string "named {STR_VAR_3}.\p"
-	.string "This TRAINER took the BATTLE TOWER\n"
+	.string "This TRAINER took the Gioia Tauro\n"
 	.string "challenge {STR_VAR_1} times!\p"
 	.string "{STR_VAR_3} is a TRAINER who aspires\n"
-	.string "for excellence in the BATTLE TOWER!$"
+	.string "for excellence in Gioia Tauro!$"
 
 gTextStoryteller_Story22Title:: @ 81AFE1D
 	.string "The Blend-Loving TRAINER$"

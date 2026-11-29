@@ -17,9 +17,9 @@ RustboroCity_Text_HaveYouChallengedGym:: @ 816696D
 	.string "realize what is required of them.$"
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:: @ 81669FE
-	.string "Hey, that's RUSTBORO's GYM BADGE!\p"
+	.string "Hey, that's Cutro's GYM BADGE!\p"
 	.string "Out of all the POKéMON GYM BADGES,\n"
-	.string "RUSTBORO's is the coolest, I'd say.$"
+	.string "Cutro's is the coolest, I'd say.$"
 
 RustboroCity_Text_YoureNewAroundHere:: @ 8166A67
 	.string "Oh? Who might you be?\n"
@@ -44,7 +44,7 @@ RustboroCity_Text_MrBrineyLovesPeeko:: @ 8166BEF
 	.string "The old sailor MR. BRINEY lives in a\n"
 	.string "cottage by the sea.\p"
 	.string "He said he was going shopping in\n"
-	.string "SLATEPORT for his pet, PEEKO.\p"
+	.string "Petilia Policastro for his pet, PEEKO.\p"
 	.string "That old seadog, he must really love\n"
 	.string "that PEEKO.$"
 
@@ -83,7 +83,7 @@ RustboroCity_Text_WaitDontTakeMyGoods:: @ 8166E7E
 RustboroCity_Text_HelpMeIWasRobbed:: @ 8166EA5
 	.string "Oh, it's you!\p"
 	.string "You're that fantastic TRAINER who\n"
-	.string "helped me in PETALBURG WOODS!\p"
+	.string "helped me in Papanice Woods!\p"
 	.string "Help me! I was robbed by TEAM {EVIL_TEAM}!\n"
 	.string "I have to get the DEVON GOODS back!\p"
 	.string "If I don't...\n"
@@ -114,12 +114,12 @@ RustboroCity_Text_MayHiHowsPokedexComing:: @ 81670A7
 	.string "MAY: Oh, hi, {PLAYER}{KUN}!\n"
 	.string "How's your POKéDEX coming along?\p"
 	.string "Mine's looking pretty decent.\p"
-	.string "I caught POKéMON in PETALBURG WOODS\n"
+	.string "I caught POKéMON in Papanice Woods\n"
 	.string "until I ran out of POKé BALLS.$"
 
 RustboroCity_Text_MayMrBrineyHint:: @ 816713C
 	.string "MAY: Oh, by the way, I passed MR. BRINEY\n"
-	.string "in PETALBURG WOODS.\p"
+	.string "in Papanice Woods.\p"
 	.string "I guess he's on his way home to his\n"
 	.string "cottage by the sea.\p"
 	.string "{PLAYER}{KUN}, you just moved here so you\n"
@@ -131,12 +131,12 @@ RustboroCity_Text_BrendanHiHowsPokedexComing:: @ 8167213
 	.string "Have you filled in any pages yet?\p"
 	.string "Mine rules.\p"
 	.string "I went on a POKéMON-catching frenzy\n"
-	.string "in PETALBURG WOODS until I ran out\l"
+	.string "in Papanice Woods until I ran out\l"
 	.string "of POKé BALLS.$"
 
 RustboroCity_Text_BrendanMrBrineyHint:: @ 81672B8
 	.string "BRENDAN: By the way, I walked by MR.\n"
-	.string "BRINEY in PETALBURG WOODS.\p"
+	.string "BRINEY in Papanice Woods.\p"
 	.string "I bet he was on his way home to his\n"
 	.string "cottage by the sea.\p"
 	.string "I bet you didn't know this, but he's\n"
@@ -155,7 +155,7 @@ RustboroCity_Text_DevonCorpSign:: @ 81673FA
 	.string "it all.”$"
 
 RustboroCity_Text_GymSign:: @ 8167439
-	.string "RUSTBORO CITY POKéMON GYM\n"
+	.string "Cutro POKéMON GYM\n"
 	.string "LEADER: ROXANNE\p"
 	.string "“The ROCK-loving honors student!”$"
 
@@ -165,7 +165,7 @@ RustboroCity_Text_DevonCorpBranchOfficeSign: @ 8167485
 	.string "and authorized personnel.”$"
 
 RustboroCity_Text_CitySign:: @ 81674DD
-	.string "RUSTBORO CITY\p"
+	.string "Cutro\p"
 	.string "“The city probing the integration of\n"
 	.string "nature and science.”$"
 

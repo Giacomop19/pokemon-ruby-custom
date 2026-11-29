@@ -19,7 +19,7 @@ FallarborTown_Text_Azurill:: @ 816C92C
 
 FallarborTown_Text_HaveYouChallengedFlannery:: @ 816C941
 	.string "Have you already challenged FLANNERY,\n"
-	.string "the LEADER of LAVARIDGE GYM?\p"
+	.string "the LEADER of Capo Rizzuto GYM?\p"
 	.string "The girl's grandfather was famous.\n"
 	.string "He was one of the ELITE FOUR in the\l"
 	.string "POKéMON LEAGUE at one point.\p"
@@ -33,7 +33,7 @@ FallarborTown_Text_ContestHallSign:: @ 816CA39
 	.string "“Burst on to the POKéMON scene!”$"
 
 FallarborTown_Text_TownSign:: @ 816CA83
-	.string "FALLARBOR TOWN\n"
+	.string "Le Castella\n"
 	.string "“A farm community with small gardens.”$"
 
 FallarborTown_Text_MoveTutorSign:: @ 816CAB9

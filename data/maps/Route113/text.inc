@@ -16,7 +16,7 @@ Route113_Text_170065:: @ 8170065
 
 Route113_Text_17007B:: @ 817007B
 	.string "ROUTE 113\n"
-	.string "{0x7B} FALLARBOR TOWN$"
+	.string "{0x7B} Le Castella$"
 
 Route113_Text_170096:: @ 8170096
 	.string "TRAINER TIPS\p"

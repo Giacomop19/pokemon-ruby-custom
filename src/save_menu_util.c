@@ -9,13 +9,20 @@
 
 EWRAM_DATA struct PokemonStorage gPokemonStorage = {0};
 
+static u8 GetSaveWindowWidth(void)
+{
+    u8 name[MAP_SECTION_NAME_LENGTH];
+    u8 width;
+    u8 minimum = IsResizeSaveWindowEnabled() ? 13 : 12;
+
+    CopyMapName(name, gMapHeader.regionMapSectionId);
+    width = (GetStringWidthInMenuWindow(name) + 7) / 8 + 1;
+    return width > minimum ? width : minimum;
+}
+
 void HandleDrawSaveWindowInfo(s16 left, s16 top)
 {
-    u32 width = 12;
-
-    // old handle for setting window width?
-    if (IsResizeSaveWindowEnabled())
-        width = 13;
+    u8 width = GetSaveWindowWidth();
 
     if (FlagGet(FLAG_SYS_POKEDEX_GET))
     {
@@ -70,7 +77,7 @@ void PrintSavePlayerName(s16 x, s16 y)
 
 void PrintSaveMapName(s16 x, s16 y)
 {
-    char name[32];
+    u8 name[MAP_SECTION_NAME_LENGTH];
 
     CopyMapName(name, gMapHeader.regionMapSectionId);
     Menu_PrintText(name, x, y);

@@ -1,7 +1,7 @@
 Route112_Text_16FDF0:: @ 816FDF0
 	.string "Grumble...\p"
 	.string "What happened to the others who went\n"
-	.string "to FALLARBOR? They're late...$"
+	.string "to Le Castella? They're late...$"
 
 Route112_Text_16FE3E:: @ 816FE3E
 	.string "Grumble...\p"
@@ -9,9 +9,10 @@ Route112_Text_16FE3E:: @ 816FE3E
 	.string "top, too..$"
 
 Route112_Text_16FE7A:: @ 816FE7A
-	.string "Eh, I'd like to get to MAUVILLE, but if\n"
-	.string "I went down these ledges, it'd be no\l"
-	.string "easy matter to get back to LAVARIDGE.$"
+	.string "Eh, I'd like to get to Isola di Capo\n"
+	.string "Rizzuto, but if I went down these ledges,\l"
+	.string "it'd be no easy matter to get back to\l"
+	.string "Capo Rizzuto.$"
 
 Route112_Text_16FEED:: @ 816FEED
 	.string "MT. CHIMNEY CABLE CAR\n"
@@ -19,9 +20,9 @@ Route112_Text_16FEED:: @ 816FEED
 
 Route112_Text_16FF19:: @ 816FF19
 	.string "MT. CHIMNEY\p"
-	.string "“For LAVARIDGE TOWN or the summit,\n"
+	.string "“For Capo Rizzuto or the summit,\n"
 	.string "please take the CABLE CAR.”$"
 
 Route112_Text_16FF64:: @ 816FF64
 	.string "ROUTE 112\n"
-	.string "{0x7B} LAVARIDGE TOWN$"
+	.string "{0x7B} Capo Rizzuto$"

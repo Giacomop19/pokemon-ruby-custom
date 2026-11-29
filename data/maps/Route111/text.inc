@@ -92,7 +92,7 @@ Route111_Text_16FC3A:: @ 816FC3A
 
 Route111_Text_16FC9C:: @ 816FC9C
 	.string "ROUTE 111\n"
-	.string "{0x7A} MAUVILLE CITY$"
+	.string "{0x7A} Isola di Capo Rizzuto$"
 
 Route111_Text_16FCB6:: @ 816FCB6
 	.string "“Our family's hearts beat as one!”\n"

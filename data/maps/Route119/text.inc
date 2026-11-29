@@ -22,10 +22,10 @@ Route119_Text_171214:: @ 8171214
 	.string "instantly carry you to any town you've\l"
 	.string "already visited.\p"
 	.string "But, to use FLY, you have to get the\n"
-	.string "GYM BADGE from FORTREE CITY.\l"
+	.string "GYM BADGE from Passo Vecchio.\l"
 	.string "That's important, so don't forget.\p"
 	.string "You should FLY home and visit\n"
-	.string "LITTLEROOT for a change.\p"
+	.string "Kroton for a change.\p"
 	.string "I bet your mom's worried about you,\n"
 	.string "{PLAYER}{KUN}.\p"
 	.string "Well, let's meet again somewhere!$"
@@ -52,8 +52,8 @@ Route119_Text_171475:: @ 8171475
 	.string "BRENDAN: Use FLY, and your POKéMON\n"
 	.string "instantly carries you to any town\l"
 	.string "you've already visited.\p"
-	.string "But you need the FORTREE GYM BADGE \n"
-	.string "to do that.\p"
+	.string "But you need the Passo Vecchio GYM\n"
+	.string "BADGE to do that.\p"
 	.string "Anyway, I have to move along.$"
 
 Route119_Text_171520:: @ 8171520
@@ -87,7 +87,7 @@ Route119_Text_1716F4:: @ 81716F4
 
 Route119_Text_171749:: @ 8171749
 	.string "ROUTE 119\n"
-	.string "{0x7C} FORTREE CITY$"
+	.string "{0x7C} Passo Vecchio$"
 
 Route119_Text_171762:: @ 8171762
 	.string "WEATHER INSTITUTE$"

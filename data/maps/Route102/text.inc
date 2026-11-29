@@ -36,8 +36,8 @@ Route102_Text_16D51A:: @ 816D51A
 
 Route102_Text_16D547:: @ 816D547
 	.string "ROUTE 102\n"
-	.string "{0x7C} OLDALE TOWN$"
+	.string "{0x7C} Mesoraca$"
 
 Route102_Text_16D55F:: @ 816D55F
 	.string "ROUTE 102\n"
-	.string "{0x7B} PETALBURG CITY$"
+	.string "{0x7B} Papanice$"

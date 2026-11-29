@@ -1,6 +1,6 @@
 SootopolisCity_House1_Text_DevelopedThisTM:: @ 818F991
 	.string "For thirty years I've remained in\n"
-	.string "SOOTOPOLIS honing my skills.\p"
+	.string "Botricello honing my skills.\p"
 	.string "I developed a shattering TM.\n"
 	.string "I bequeath it to you!$"
 

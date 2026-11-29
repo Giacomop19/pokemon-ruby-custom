@@ -1,6 +1,6 @@
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:: @ 816E080
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've made land in SLATEPORT!\p"
+	.string "We've made land in Petilia Policastro!\p"
 	.string "I suppose you're going to visit CAPT.\n"
 	.string "STERN and deliver the DEVON GOODS?$"
 
@@ -8,10 +8,10 @@ Route109_Text_16E0F9:: @ 816E0F9
 	.string "MR. BRINEY: Aren't you delivering the\n"
 	.string "DEVON GOODS?\p"
 	.string "Or were you meaning to sail back to\n"
-	.string "DEWFORD?$"
+	.string "Steccato di Cutro?$"
 
 Route109_Text_16E159:: @ 816E159
-	.string "MR. BRINEY: DEWFORD it is, then!\p"
+	.string "MR. BRINEY: Steccato di Cutro it is, then!\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 
@@ -21,7 +21,7 @@ Route109_Text_16E1B1:: @ 816E1B1
 
 DewfordTown_Text_BrineyLandedInSlateport:: @ 816E1FA
 	.string "MR. BRINEY: Ahoy! We've made land in\n"
-	.string "SLATEPORT!\p"
+	.string "Petilia Policastro!\p"
 	.string "You just go on and tell me whenever\n"
 	.string "you want to set sail again!$"
 

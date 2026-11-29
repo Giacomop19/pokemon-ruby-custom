@@ -6,6 +6,6 @@ EverGrandeCity_Text_EnteringPokemonLeague:: @ 816A763
 	.string "CENTER GATE$"
 
 EverGrandeCity_Text_CitySign:: @ 816A787
-	.string "EVER GRANDE CITY\p"
+	.string "Capocolonna\p"
 	.string "“The paradise of flowers, the sea,\n"
 	.string "and POKéMON.”$"

@@ -1,7 +1,7 @@
 PacifidlogTown_House3_Text_WillingToTradeIt:: @ 817940E
 	.string "Hello, TRAINER. Would you do me a favor\n"
 	.string "and trade POKéMON with me?\p"
-	.string "Living in PACIFIDLOG, I can only catch\n"
+	.string "Living in Tufolo, I can only catch\n"
 	.string "certain kinds of POKéMON.\p"
 	.string "{STR_VAR_1}? Do you have one?\n"
 	.string "I'll trade you my {STR_VAR_2} for it.$"

@@ -76,8 +76,8 @@ LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly:: @ 818A65B
 
 LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly:: @ 818A6D4
 	.string "Whatever anyone says, my favorite\n"
-	.string "TRAINER is DEWFORD's GYM LEADER\l"
-	.string "BRAWLY!$"
+	.string "TRAINER is Steccato di Cutro's GYM\l"
+	.string "LEADER BRAWLY!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather:: @ 818A71E
 	.string "You've surpassed your own father in\n"

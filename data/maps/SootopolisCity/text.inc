@@ -21,19 +21,19 @@ SootopolisCity_Text_WonderWhatWorldIsLike:: @ 81697A7
 
 SootopolisCity_Text_NoOrdinaryTourist1:: @ 8169813
 	.string "Hm!\n"
-	.string "You've come all the way to SOOTOPOLIS?\l"
+	.string "You've come all the way to Botricello?\l"
 	.string "You're no ordinary tourist.\p"
 	.string "But I suppose that doesn't make you an\n"
 	.string "extraordinary tourist, either.$"
 
 SootopolisCity_Text_SootopolisSkyBeautiful:: @ 81698A0
-	.string "SOOTOPOLIS sprang up as a town in the\n"
+	.string "Botricello sprang up as a town in the\n"
 	.string "crater of a volcano.\p"
 	.string "If you look up at the sky, the lip of\n"
 	.string "the crater is also visible.\l"
 	.string "So, all you see is the sky in a circle.\p"
 	.string "But that's what makes the sky above\n"
-	.string "SOOTOPOLIS the most beautiful.$"
+	.string "Botricello the most beautiful.$"
 
 SootopolisCity_Text_YouCameInRainstorm:: @ 8169988
 	.string "STEVEN: {PLAYER}{KUN}, you came, too?\n"
@@ -59,14 +59,14 @@ SootopolisCity_Text_PeopleNeedRainToLive:: @ 8169AE7
 	.string "People and POKéMON need water to live...\p"
 	.string "But why does this rain fill us with\n"
 	.string "so much dread?\p"
-	.string "The rain clouds over SOOTOPOLIS will\n"
+	.string "The rain clouds over Botricello will\n"
 	.string "keep building and soon extend all\l"
 	.string "over HOENN...\p"
 	.string "If that were to happen...$"
 
 SootopolisCity_Text_CaveOfOriginWithBlueOrb:: @ 8169BC7
 	.string "WALLACE: The CAVE OF ORIGIN is ahead.\p"
-	.string "No one from SOOTOPOLIS is permitted\n"
+	.string "No one from Botricello is permitted\n"
 	.string "to enter the CAVE OF ORIGIN.\p"
 	.string "But you must go.\n"
 	.string "Together with your BLUE ORB.\p"
@@ -117,14 +117,14 @@ SootopolisCity_Text_PeopleNeedSunlightToLive:: @ 8169F6B
 	.string "to live...\p"
 	.string "But why does this sunlight fill us\n"
 	.string "with so much dread?\p"
-	.string "The blazing sun over SOOTOPOLIS is\n"
+	.string "The blazing sun over Botricello is\n"
 	.string "intensifying... Soon, all of HOENN\l"
 	.string "will be under its withering glare...\p"
 	.string "If that were to happen...$"
 
 SootopolisCity_Text_CaveOfOriginWithRedOrb:: @ 816A06C
 	.string "WALLACE: The CAVE OF ORIGIN is ahead.\p"
-	.string "No one from SOOTOPOLIS is permitted\n"
+	.string "No one from Botricello is permitted\n"
 	.string "to enter the CAVE OF ORIGIN.\p"
 	.string "But you must go. \n"
 	.string "Together with your RED ORB.\p"
@@ -160,7 +160,7 @@ SootopolisCity_Text_NaturalBalanceIsShifting:: @ 816A2FB
 
 SootopolisCity_Text_WeOweItAllToYou:: @ 816A33E
 	.string "STEVEN: {PLAYER}{KUN}, we owe it all to you.\p"
-	.string "The sky above SOOTOPOLIS has returned\n"
+	.string "The sky above Botricello has returned\n"
 	.string "to normal. For that, WALLACE sends his\l"
 	.string "thanks, too.\p"
 	.string "And, that same WALLACE is waiting for\n"
@@ -189,7 +189,7 @@ SootopolisCity_Text_BecomeYourFan:: @ 816A531
 
 SootopolisCity_Text_NoOrdinaryTourist2:: @ 816A587
 	.string "Hm!\n"
-	.string "You've come all the way to SOOTOPOLIS?\l"
+	.string "You've come all the way to Botricello?\l"
 	.string "You're no ordinary tourist.\p"
 	.string "But I suppose that doesn't make you an\n"
 	.string "extraordinary tourist, either.$"
@@ -205,11 +205,11 @@ SootopolisCity_Text_WhereIsMyHouse:: @ 816A6AE
 	.string "Hunh? Where is my house?$"
 
 SootopolisCity_Text_GymSign:: @ 816A6C7
-	.string "SOOTOPOLIS CITY POKéMON GYM\n"
+	.string "Botricello POKéMON GYM\n"
 	.string "LEADER: WALLACE\p"
 	.string "“Artist, and lover of WATER.”$"
 
 SootopolisCity_Text_CitySign:: @ 816A711
-	.string "SOOTOPOLIS CITY\p"
+	.string "Botricello\p"
 	.string "“The mystical city where history\n"
 	.string "slumbers.”$"

@@ -1,6 +1,9 @@
 #ifndef GUARD_REGION_MAP_H
 #define GUARD_REGION_MAP_H
 
+#define MAP_SECTION_NAME_LENGTH 32
+#define MAP_SECTION_LABEL_LEFT 12
+
 struct RegionMapLocation
 {
     u8 x, y;
@@ -10,7 +13,7 @@ struct RegionMapLocation
 
 struct RegionMap
 {
-    u8 mapSectionName[20];
+    u8 unusedNameBuffer[20];
     /*0x14*/ u16 mapSectionId;
     /*0x16*/ u8 unk16;
     /*0x17*/ u8 everGrandeCityArea;
@@ -55,7 +58,8 @@ struct RegionMap
     /*0x7D*/ bool8 needUpdateVideoRegs;
     /*0x7E*/ bool8 blinkPlayerIcon;
     /*0x7F*/ bool8 playerIsInCave;
-    /*0x080*/ u8 filler80[0x100];
+    /*0x080*/ u8 mapSectionName[MAP_SECTION_NAME_LENGTH];
+    /*0x0A0*/ u8 fillerA0[0xE0];
     /*0x180*/ u8 cursorSmallImage[0x100];
     /*0x280*/ u8 cursorLargeImage[0x600];
 }; // size: 0x880

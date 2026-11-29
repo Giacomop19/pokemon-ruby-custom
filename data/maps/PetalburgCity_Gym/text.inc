@@ -21,7 +21,7 @@ PetalburgCity_Gym_Text_DadOhYoureWallyRight:: @ 8179F37
 
 PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon:: @ 8179F70
 	.string "WALLY: I'm going to go stay with my\n"
-	.string "relatives in VERDANTURF TOWN.\p"
+	.string "relatives in Cirò.\p"
 	.string "I thought I would be lonely by myself,\n"
 	.string "so I wanted to take a POKéMON along.\p"
 	.string "But I've never caught a POKéMON before.\n"
@@ -75,7 +75,7 @@ PetalburgCity_Gym_Text_DadGoCollectBadges:: @ 817A2A4
 	.string "DAD: Now...\p"
 	.string "{PLAYER}, if you want to become a\n"
 	.string "strong TRAINER, here's my advice.\p"
-	.string "Head for RUSTBORO CITY beyond this\n"
+	.string "Head for Cutro beyond this\n"
 	.string "town.\p"
 	.string "There, you should challenge the GYM\n"
 	.string "LEADER, ROXANNE.\p"
@@ -90,7 +90,7 @@ PetalburgCity_Gym_Text_DadGoCollectBadges:: @ 817A2A4
 
 PetalburgCity_Gym_Text_NormanGoToRustboro:: @ 817A41E
 	.string "DAD: Hm? Aren't you going to the\n"
-	.string "POKéMON GYM in RUSTBORO CITY?\p"
+	.string "POKéMON GYM in Cutro?\p"
 	.string "There's no challenge for me to\n"
 	.string "battle a greenhorn TRAINER.\p"
 	.string "{PLAYER}, I want you to challenge me\n"
@@ -100,10 +100,10 @@ PetalburgCity_Gym_Text_NormanGoToRustboro:: @ 817A41E
 
 PetalburgCity_Gym_Text_NormanGoToDewford:: @ 817A518
 	.string "DAD: I see... So, you've beaten the\n"
-	.string "GYM LEADER in RUSTBORO CITY.\p"
+	.string "GYM LEADER in Cutro.\p"
 	.string "But there are many more TRAINERS\n"
 	.string "who are stronger than you, {PLAYER}.\p"
-	.string "Across the sea in DEWFORD TOWN is a\n"
+	.string "Across the sea in Steccato di Cutro is a\n"
 	.string "GYM LEADER named BRAWLY.\p"
 	.string "You should go challenge him.$"
 
@@ -189,7 +189,7 @@ PetalburgCity_Gym_Text_GymGuideAdvice:: @ 817AB96
 	.string "beat the awaiting TRAINERS.\p"
 	.string "Whoops! The doors in this room are\n"
 	.string "already open, so don't attack me!\p"
-	.string "The TRAINERS of PETALBURG GYM use\n"
+	.string "The TRAINERS of Papanice GYM use\n"
 	.string "all kinds of items.\p"
 	.string "The door at the left leads to the\n"
 	.string "SPEED ROOM.\p"
@@ -291,7 +291,7 @@ PetalburgCity_Gym_Text_BerkePostBattle:: @ 817B2E4
 
 PetalburgCity_Gym_Text_BerkePostBadge:: @ 817B39B
 	.string "Since your dad became the LEADER,\n"
-	.string "the TRAINERS of PETALBURG CITY have\l"
+	.string "the TRAINERS of Papanice have\l"
 	.string "become a lot tougher.$"
 
 PetalburgCity_Gym_Text_MaryIntro:: @ 817B3F7
@@ -403,9 +403,9 @@ PetalburgCity_Gym_Text_EnterGymLeadersRoom:: @ 817BA3D
 	.string "Do you want to go through?$"
 
 PetalburgCity_Gym_Text_GymStatue:: @ 817BAA5
-	.string "PETALBURG CITY POKéMON GYM$"
+	.string "Papanice POKéMON GYM$"
 
 PetalburgCity_Gym_Text_GymStatueCertified:: @ 817BAC0
-	.string "PETALBURG CITY POKéMON GYM\p"
+	.string "Papanice POKéMON GYM\p"
 	.string "NORMAN'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

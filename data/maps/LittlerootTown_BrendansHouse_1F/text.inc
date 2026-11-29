@@ -26,7 +26,7 @@ PlayersHouse_1F_Text_OhComeQuickly:: @ 81725A3
 	.string "Quick! Come quickly!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:: @ 81725C9
-	.string "MOM: Look! It's PETALBURG GYM!\n"
+	.string "MOM: Look! It's Papanice GYM!\n"
 	.string "Maybe DAD will be on!$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:: @ 81725FE
@@ -73,7 +73,7 @@ PlayersHouse_1F_Text_Machoke2:: @ 8172831
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:: @ 8172841
 	.string "INTERVIEWER: ...We brought you this\n"
-	.string "report from in front of PETALBURG GYM.$"
+	.string "report from in front of Papanice GYM.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV: @ 817288C
 	.string "There is a movie on TV.\p"
@@ -103,14 +103,14 @@ PlayersHouse_1F_Text_TicketFromBrineyCameForYou:: @ 817298B
 PlayersHouse_1F_Text_PortsInSlateportLilycove:: @ 8172A7D
 	.string "DAD: Hm, a TICKET for a ferry?\p"
 	.string "If I recall, there are ferry ports in\n"
-	.string "SLATEPORT and LILYCOVE.\p"
+	.string "Petilia Policastro and Al Gesù.\p"
 	.string "{PLAYER}, if you have ambition as a\n"
-	.string "TRAINER, go to the BATTLE TOWER.\p"
+	.string "TRAINER, go to Gioia Tauro.\p"
 	.string "It should teach you that there is\n"
 	.string "no end to a TRAINER's chosen path.$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:: @ 8172B5E
-	.string "I'd better get back to PETALBURG GYM.\p"
+	.string "I'd better get back to Papanice GYM.\p"
 	.string "MOM, thanks for looking after the house\n"
 	.string "while I'm away.$"
 

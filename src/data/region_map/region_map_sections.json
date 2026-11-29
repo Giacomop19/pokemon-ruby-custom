@@ -2,7 +2,7 @@
     "map_sections": [
         {
             "id": "MAPSEC_LITTLEROOT_TOWN",
-            "name": "LITTLEROOT{NAME_END} TOWN",
+            "name": "Kroton",
             "x": 4,
             "y": 11,
             "width": 1,
@@ -10,7 +10,7 @@
         },
         {
             "id": "MAPSEC_OLDALE_TOWN",
-            "name": "OLDALE{NAME_END} TOWN",
+            "name": "Mesoraca",
             "x": 4,
             "y": 9,
             "width": 1,
@@ -18,7 +18,7 @@
         },
         {
             "id": "MAPSEC_DEWFORD_TOWN",
-            "name": "DEWFORD{NAME_END} TOWN",
+            "name": "Steccato{NAME_END} di Cutro",
             "x": 2,
             "y": 14,
             "width": 1,
@@ -26,7 +26,7 @@
         },
         {
             "id": "MAPSEC_LAVARIDGE_TOWN",
-            "name": "LAVARIDGE{NAME_END} TOWN",
+            "name": "Capo Rizzuto",
             "x": 5,
             "y": 3,
             "width": 1,
@@ -34,7 +34,7 @@
         },
         {
             "id": "MAPSEC_FALLARBOR_TOWN",
-            "name": "FALLARBOR{NAME_END} TOWN",
+            "name": "Le Castella",
             "x": 3,
             "y": 0,
             "width": 1,
@@ -42,7 +42,7 @@
         },
         {
             "id": "MAPSEC_VERDANTURF_TOWN",
-            "name": "VERDANTURF{NAME_END} TOWN",
+            "name": "Cirò",
             "x": 4,
             "y": 6,
             "width": 1,
@@ -50,7 +50,7 @@
         },
         {
             "id": "MAPSEC_PACIFIDLOG_TOWN",
-            "name": "PACIFIDLOG{NAME_END} TOWN",
+            "name": "Tufolo",
             "x": 17,
             "y": 10,
             "width": 1,
@@ -58,7 +58,7 @@
         },
         {
             "id": "MAPSEC_PETALBURG_CITY",
-            "name": "PETALBURG{NAME_END} CITY",
+            "name": "Papanice",
             "x": 1,
             "y": 9,
             "width": 1,
@@ -66,7 +66,7 @@
         },
         {
             "id": "MAPSEC_SLATEPORT_CITY",
-            "name": "SLATEPORT{NAME_END} CITY",
+            "name": "Petilia{NAME_END} Policastro",
             "x": 8,
             "y": 10,
             "width": 1,
@@ -74,7 +74,7 @@
         },
         {
             "id": "MAPSEC_MAUVILLE_CITY",
-            "name": "MAUVILLE{NAME_END} CITY",
+            "name": "Isola di Capo{NAME_END} Rizzuto",
             "x": 8,
             "y": 6,
             "width": 2,
@@ -82,7 +82,7 @@
         },
         {
             "id": "MAPSEC_RUSTBORO_CITY",
-            "name": "RUSTBORO{NAME_END} CITY",
+            "name": "Cutro",
             "x": 0,
             "y": 5,
             "width": 1,
@@ -90,7 +90,7 @@
         },
         {
             "id": "MAPSEC_FORTREE_CITY",
-            "name": "FORTREE{NAME_END} CITY",
+            "name": "Passo Vecchio",
             "x": 12,
             "y": 0,
             "width": 1,
@@ -98,7 +98,7 @@
         },
         {
             "id": "MAPSEC_LILYCOVE_CITY",
-            "name": "LILYCOVE{NAME_END} CITY",
+            "name": "Al Gesù",
             "x": 18,
             "y": 3,
             "width": 2,
@@ -106,7 +106,7 @@
         },
         {
             "id": "MAPSEC_MOSSDEEP_CITY",
-            "name": "MOSSDEEP{NAME_END} CITY",
+            "name": "Petilia{NAME_END} Policastro",
             "x": 24,
             "y": 5,
             "width": 2,
@@ -114,7 +114,7 @@
         },
         {
             "id": "MAPSEC_SOOTOPOLIS_CITY",
-            "name": "SOOTOPOLIS{NAME_END} CITY",
+            "name": "Botricello",
             "x": 21,
             "y": 7,
             "width": 1,
@@ -122,7 +122,7 @@
         },
         {
             "id": "MAPSEC_EVER_GRANDE_CITY",
-            "name": "EVER GRANDE{NAME_END} CITY",
+            "name": "Capocolonna",
             "x": 27,
             "y": 8,
             "width": 1,
@@ -466,7 +466,7 @@
         },
         {
             "id": "MAPSEC_BATTLE_TOWER",
-            "name": "BATTLE TOWER",
+            "name": "Gioia Tauro",
             "x": 22,
             "y": 12,
             "width": 1,
@@ -474,7 +474,7 @@
         },
         {
             "id": "MAPSEC_PETALBURG_WOODS",
-            "name": "PETALBURG WOODS",
+            "name": "Papanice Woods",
             "x": 0,
             "y": 8,
             "width": 1,
@@ -498,7 +498,7 @@
         },
         {
             "id": "MAPSEC_NEW_MAUVILLE",
-            "name": "NEW MAUVILLE",
+            "name": "New Isola",
             "x": 8,
             "y": 7,
             "width": 1,

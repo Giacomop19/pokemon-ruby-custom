@@ -50,7 +50,8 @@ SlateportCity_Text_HowTownIsBornAndGrows:: @ 81648A0
 SlateportCity_Text_SlateportWonderfulPlace:: @ 8164937
 	.string "Shopping where you can breathe the\n"
 	.string "scent of the ocean...\p"
-	.string "SLATEPORT is such a wonderful place!$"
+	.string "Petilia Policastro is such a wonderful\n"
+	.string "place!$"
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:: @ 8164995
 	.string "If you put DOLLS or CUSHIONS on the\n"
@@ -68,7 +69,7 @@ SlateportCity_Text_GoingToCompeteInPokemonContest:: @ 8164A30
 
 SlateportCity_Text_BushedHikingFromMauville:: @ 8164AA9
 	.string "Whew... I'm just bushed...\p"
-	.string "I hiked over from MAUVILLE CITY.\n"
+	.string "I hiked over from Isola di Capo Rizzuto.\n"
 	.string "But, boy, this city's huge.\p"
 	.string "If I'd known this, I would've ridden\n"
 	.string "my BIKE here.$"
@@ -153,7 +154,7 @@ SlateportCity_Text_CantChangeTradeMonName:: @ 8164FFC
 
 SlateportCity_Text_ContestHallBuiltRecently:: @ 816507C
 	.string "A POKéMON CONTEST HALL opened in\n"
-	.string "SLATEPORT recently.\p"
+	.string "Petilia Policastro recently.\p"
 	.string "I plan on entering after I improve the\n"
 	.string "condition of my POKéMON.$"
 
@@ -278,12 +279,12 @@ SlateportCity_Text_SternsShipyardNearsCompletion:: @ 81658E8
 	.string "STERN'S SHIPYARD\p"
 	.string "“The ferry S.S. TIDAL nears\n"
 	.string "completion for serving the ports of\l"
-	.string "SLATEPORT and LILYCOVE.”$"
+	.string "Petilia Policastro and Al Gesù.”$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:: @ 8165952
 	.string "STERN'S SHIPYARD\p"
-	.string "“Boarding of the SLATEPORT-LILYCOVE\n"
-	.string "ferry S.S. TIDAL is handled at the\l"
+	.string "“Boarding of the Petilia Policastro-Al\n"
+	.string "Gesù ferry S.S. TIDAL is handled at the\l"
 	.string "HARBOR.”$"
 
 SlateportCity_Text_PokemonFanClubSign:: @ 81659B3
@@ -296,23 +297,23 @@ SlateportCity_Text_OceanicMuseumSign:: @ 81659E3
 	.string "OCEANIC MUSEUM$"
 
 SlateportCity_Text_CitySign:: @ 8165A17
-	.string "SLATEPORT CITY\p"
+	.string "Petilia Policastro\p"
 	.string "“The port where people and POKéMON\n"
 	.string "cross paths.”$"
 
 SlateportCity_Text_MarketSign:: @ 8165A57
-	.string "SLATEPORT MARKET\n"
+	.string "Petilia Policastro MARKET\n"
 	.string "“Unique items found nowhere else!”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:: @ 8165A8B
-	.string "SLATEPORT HARBOR\p"
+	.string "Petilia Policastro HARBOR\p"
 	.string "“The ferry S.S. TIDAL is under\n"
 	.string "construction in the SHIPYARD.\p"
 	.string "“Service is scheduled to begin\n"
 	.string "shortly.”$"
 
 SlateportCity_Text_HarborSign:: @ 8165B02
-	.string "SLATEPORT HARBOR\p"
+	.string "Petilia Policastro HARBOR\p"
 	.string "“Enjoy a delightful cruise on the\n"
 	.string "ferry S.S. TIDAL.”$"
 

@@ -160,9 +160,9 @@ MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:: @ 818D324
 	.string "bring some more POKéMON.$"
 
 MossdeepCity_Gym_Text_GymStatue:: @ 818D40A
-	.string "MOSSDEEP CITY POKéMON GYM$"
+	.string "Petilia Policastro POKéMON GYM$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:: @ 818D424
-	.string "MOSSDEEP CITY POKéMON GYM\p"
+	.string "Petilia Policastro POKéMON GYM\p"
 	.string "LIZA AND TATE'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

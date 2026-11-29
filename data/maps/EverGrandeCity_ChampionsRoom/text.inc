@@ -58,7 +58,7 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:: @ 819134D
 	.string "... ... ... ... ... ... ... ...\n"
 	.string "{PLAYER}{KUN}, you've finally done it.\p"
 	.string "When I heard that you defeated your\n"
-	.string "own father at the PETALBURG GYM,\l"
+	.string "own father at the Papanice GYM,\l"
 	.string "I thought perhaps you had a chance...\p"
 	.string "But to think you've actually become\n"
 	.string "the CHAMPION!\p"

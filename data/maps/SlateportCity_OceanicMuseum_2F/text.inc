@@ -105,7 +105,7 @@ SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:: @ 817F433
 SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:: @ 817F4B6
 	.string "I saw a model of a ship here.\p"
 	.string "It reminded me of the ABANDONED SHIP\n"
-	.string "near DEWFORD TOWN...$"
+	.string "near Steccato di Cutro...$"
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:: @ 817F50E
 	.string "Don't you dare run around inside\n"
@@ -141,7 +141,7 @@ SlateportCity_OceanicMuseum_2F_Text_HoennModel:: @ 817F754
 	.string "“MODEL OF HOENN REGION”\p"
 	.string "It's a miniature diorama of the\n"
 	.string "HOENN region.\p"
-	.string "Where is LITTLEROOT TOWN on this?$"
+	.string "Where is Kroton on this?$"
 
 SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay:: @ 817F7BC
 	.string "It's a display on the flow of seawater.\p"

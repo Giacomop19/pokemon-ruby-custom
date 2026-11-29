@@ -1,7 +1,7 @@
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:: @ 8176312
 	.string "Hey, how's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "LAVARIDGE's GYM LEADER FLANNERY\n"
+	.string "Capo Rizzuto's GYM LEADER FLANNERY\n"
 	.string "uses FIRE-type POKéMON.\p"
 	.string "Her passion for POKéMON burns stronger\n"
 	.string "and hotter than a volcano.\p"
@@ -129,12 +129,12 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:: @ 8176B8F
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:: @ 8176C4A
 	.string "Your power reminds me of someone...\p"
 	.string "Oh! I know! You battle like NORMAN,\n"
-	.string "the GYM LEADER of PETALBURG.$"
+	.string "the GYM LEADER of Papanice.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:: @ 8176CAF
-	.string "LAVARIDGE TOWN POKéMON GYM$"
+	.string "Capo Rizzuto POKéMON GYM$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:: @ 8176CCA
-	.string "LAVARIDGE TOWN POKéMON GYM\p"
+	.string "Capo Rizzuto POKéMON GYM\p"
 	.string "FLANNERY'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

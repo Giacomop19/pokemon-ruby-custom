@@ -38,7 +38,7 @@ MtChimney_Text_195920:: @ 8195920
 
 MtChimney_Text_19595C:: @ 819595C
 	.string "{0x7A} JAGGED PATH\n"
-	.string "LAVARIDGE TOWN AHEAD$"
+	.string "Capo Rizzuto AHEAD$"
 
 MtChimney_Text_19597F:: @ 819597F
 	.string "I've been to the hot springs and\n"

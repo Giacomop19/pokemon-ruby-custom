@@ -1,7 +1,7 @@
 LavaridgeTown_Text_MayNiceBadgesTakeThis:: @ 816BDA4
 	.string "MAY: {PLAYER}{KUN}! Long time no see!\p"
 	.string "Oh? While I was visiting the hot springs,\n"
-	.string "you got the LAVARIDGE GYM BADGE.\p"
+	.string "you got the Capo Rizzuto GYM BADGE.\p"
 	.string "You must have caught good POKéMON...\n"
 	.string "No, I guess you raised some.\p"
 	.string "I guess it would be okay for you to\n"
@@ -16,7 +16,7 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:: @ 816BE7D
 	.string "You're trying hard because you don't\n"
 	.string "want to lose to me, I bet!\p"
 	.string "{PLAYER}{KUN}, I think I should challenge\n"
-	.string "your dad in PETALBURG GYM.\p"
+	.string "your dad in Papanice GYM.\p"
 	.string "{PLAYER}{KUN}, see you again!$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:: @ 816BF92
@@ -36,7 +36,7 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:: @ 816C020
 	.string "You might look around for those.\p"
 	.string "As for me...\n"
 	.string "I'm considering challenging NORMAN,\l"
-	.string "the GYM LEADER of PETALBURG.\p"
+	.string "the GYM LEADER of Papanice.\p"
 	.string "Unlike you, {PLAYER}, your dad looks like\n"
 	.string "he really is tough.\p"
 	.string "See you around!$"
@@ -115,12 +115,12 @@ LavaridgeTown_Text_HotSpringsClaims:: @ 816C694
 	.string "money...$"
 
 LavaridgeTown_Text_TownSign:: @ 816C72F
-	.string "LAVARIDGE TOWN\p"
+	.string "Capo Rizzuto\p"
 	.string "“POKéMON CENTER HOT SPRINGS\n"
 	.string "An excellent place for relaxing!”$"
 
 LavaridgeTown_Text_GymSign:: @ 816C77C
-	.string "LAVARIDGE TOWN POKéMON GYM\n"
+	.string "Capo Rizzuto POKéMON GYM\n"
 	.string "LEADER: FLANNERY\l"
 	.string "“One with a fiery passion that burns!”$"
 

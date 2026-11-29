@@ -19,8 +19,8 @@ MossdeepCity_Text_WhatToDoWithWeirdRock:: @ 81691A7
 	.string "supposed to do with some weird rock?$"
 
 MossdeepCity_Text_WailmerWatching:: @ 81691F2
-	.string "Around MOSSDEEP, you can see wild\n"
-	.string "WAILMER.\p"
+	.string "Around Petilia Policastro, you can see\n"
+	.string "wild WAILMER.\p"
 	.string "It's called, uh...\n"
 	.string "What was it now...\p"
 	.string "WAI, WAI, WAI...\p"
@@ -31,7 +31,7 @@ MossdeepCity_Text_SpaceCenterLaunchingRockets:: @ 8169266
 	.string "launching huge rockets.$"
 
 MossdeepCity_Text_WailmerDisappeared:: @ 81692A1
-	.string "I'd heard from my mates in LILYCOVE\n"
+	.string "I'd heard from my mates in Al Gesù\n"
 	.string "that the herd of WAILMER has\l"
 	.string "disappeared.\p"
 	.string "What went down over there, I wonder?$"
@@ -71,14 +71,14 @@ MossdeepCity_Text_ItsAWhiteRock:: @ 81695D3
 	.string "It's a white rock.$"
 
 MossdeepCity_Text_GymSign:: @ 81695E6
-	.string "MOSSDEEP CITY POKéMON GYM\n"
+	.string "Petilia Policastro POKéMON GYM\n"
 	.string "LEADERS: LIZA & TATE\p"
 	.string "“The mystic combination!”$"
 
 MossdeepCity_Text_CitySign:: @ 816962F
-	.string "MOSSDEEP CITY\n"
+	.string "Petilia Policastro\n"
 	.string "“Our slogan: Cherish POKéMON!”$"
 
 MossdeepCity_Text_SpaceCenterSign:: @ 816965C
-	.string "MOSSDEEP SPACE CENTER\n"
+	.string "Petilia Policastro SPACE CENTER\n"
 	.string "“The closest place to space.”$"

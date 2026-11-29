@@ -1,6 +1,6 @@
 PetalburgCity_Text_WhereIsWally:: @ 816433E
 	.string "Where has our WALLY gone?\p"
-	.string "We have to leave for VERDANTURF TOWN\n"
+	.string "We have to leave for Cirò\n"
 	.string "very soon...$"
 
 PetalburgCity_Text_AreYouRookieTrainer:: @ 816438A
@@ -12,7 +12,7 @@ PetalburgCity_Text_AreYouRookieTrainer:: @ 816438A
 	.string "is in the town.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:: @ 8164426
-	.string "See? This is PETALBURG CITY's GYM.$"
+	.string "See? This is Papanice's GYM.$"
 
 PetalburgCity_Text_ThisIsGymSign:: @ 8164449
 	.string "This is the GYM's sign. Look for it\n"
@@ -32,12 +32,12 @@ PetalburgCity_Text_FullPartyExplanation:: @ 816453F
 	.string "BOX over a PC connection.$"
 
 PetalburgCity_Text_GymSign:: @ 81645BB
-	.string "PETALBURG CITY POKéMON GYM\n"
+	.string "Papanice POKéMON GYM\n"
 	.string "LEADER: NORMAN\l"
 	.string "“A man in pursuit of power!”$"
 
 PetalburgCity_Text_CitySign:: @ 8164602
-	.string "PETALBURG CITY\n"
+	.string "Papanice\n"
 	.string "“Where people mingle with nature.”$"
 
 PetalburgCity_Text_WallyHouseSign:: @ 8164634

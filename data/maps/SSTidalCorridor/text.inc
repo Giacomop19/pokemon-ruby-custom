@@ -11,11 +11,11 @@ SSTidalCorridor_Text_199088:: @ 8199088
 
 SSTidalCorridor_Text_1990B4:: @ 81990B4
 SSTidalRooms_Text_1990B4:: @ 81990B4
-	.string "We have made land in SLATEPORT CITY.\n"
+	.string "We have made land in Petilia Policastro.\n"
 	.string "Thank you for sailing with us.$"
 
 SSTidalRooms_Text_1990F8:: @ 81990F8
-	.string "We have made land in LILYCOVE CITY.\n"
+	.string "We have made land in Al Gesù.\n"
 	.string "Thank you for sailing with us.$"
 
 SSTidalCorridor_Text_19913B:: @ 819913B

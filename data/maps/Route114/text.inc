@@ -13,7 +13,7 @@ Route114_Text_1701F9:: @ 81701F9
 
 Route114_Text_170206:: @ 8170206
 	.string "METEOR FALLS\n"
-	.string "RUSTBORO CITY THROUGH HERE$"
+	.string "Cutro THROUGH HERE$"
 
 Route114_Text_17022E:: @ 817022E
 	.string "FOSSIL MANIAC'S HOUSE\n"

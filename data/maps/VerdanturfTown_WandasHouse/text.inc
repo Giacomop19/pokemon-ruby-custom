@@ -75,9 +75,9 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:: @ 8178983
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:: @ 81789DD
 	.string "If anything were to happen to WALLY,\n"
 	.string "I would never be able to look his\l"
-	.string "parents in PETALBURG in the eye...$"
+	.string "parents in Papanice in the eye...$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:: @ 8178A47
-	.string "WALLY was in EVER GRANDE?\p"
-	.string "His parents in PETALBURG would be\n"
+	.string "WALLY was in Capocolonna?\p"
+	.string "His parents in Papanice would be\n"
 	.string "astonished to hear that!$"

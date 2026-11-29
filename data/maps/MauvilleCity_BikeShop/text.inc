@@ -18,7 +18,7 @@ MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:: @ 81810B1
 	.string "RYDEL: Hm, hm... ... ... ... ...\n"
 	.string "... ... ... ... ... ... ... ...\p"
 	.string "You're saying that you came all this\n"
-	.string "way from LITTLEROOT?\p"
+	.string "way from Kroton?\p"
 	.string "My goodness!\n"
 	.string "That's ridiculously far!\p"
 	.string "If you had one of my BIKES, you could\n"

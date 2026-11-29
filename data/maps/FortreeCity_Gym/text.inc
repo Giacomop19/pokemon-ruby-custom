@@ -1,7 +1,7 @@
 FortreeCity_Gym_Text_GymGuideAdvice:: @ 818589C
 	.string "Yo, how's it going, CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "FORTREE GYM LEADER WINONA is a\n"
+	.string "Passo Vecchio GYM LEADER WINONA is a\n"
 	.string "master of FLYING-type POKéMON.\p"
 	.string "She's waiting at the back of this GYM,\n"
 	.string "behind the rotating doors.\p"
@@ -30,7 +30,7 @@ FortreeCity_Gym_Text_JaredPostBattle:: @ 8185A02
 FortreeCity_Gym_Text_WillIntro:: @ 8185A7F
 	.string "The lovers of BIRD POKéMON aspire\n"
 	.string "to join this GYM.\p"
-	.string "As a member of the FORTREE GYM,\n"
+	.string "As a member of the Passo Vecchio GYM,\n"
 	.string "I'm not allowed to lose!$"
 
 FortreeCity_Gym_Text_WillDefeat:: @ 8185AEC
@@ -66,11 +66,11 @@ FortreeCity_Gym_Text_KyleeDefeat:: @ 8185C7C
 
 FortreeCity_Gym_Text_KyleePostBattle:: @ 8185C8C
 	.string "Thanks to WINONA, the people of\n"
-	.string "FORTREE can live without fear.$"
+	.string "Passo Vecchio can live without fear.$"
 
 FortreeCity_Gym_Text_WinonaIntro:: @ 8185CCB
 	.string "I am WINONA. I am the LEADER of the\n"
-	.string "FORTREE POKéMON GYM.\p"
+	.string "Passo Vecchio POKéMON GYM.\p"
 	.string "I have become one with BIRD POKéMON\n"
 	.string "and have soared the skies...\p"
 	.string "However grueling the battle, we have\n"
@@ -108,9 +108,9 @@ FortreeCity_Gym_Text_WinonaPostBattle:: @ 8185F98
 	.string "devoted to BIRD POKéMON.$"
 
 FortreeCity_Gym_Text_GymStatue:: @ 8185FD5
-	.string "FORTREE CITY POKéMON GYM$"
+	.string "Passo Vecchio POKéMON GYM$"
 
 FortreeCity_Gym_Text_GymStatueCertified:: @ 8185FEE
-	.string "FORTREE CITY POKéMON GYM\p"
+	.string "Passo Vecchio POKéMON GYM\p"
 	.string "WINONA'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

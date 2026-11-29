@@ -16,7 +16,7 @@ FortreeCity_Text_ThisTimeIllBeatWinona:: @ 8167642
 FortreeCity_Text_TreesGrowByDrinkingRainwater:: @ 816768A
 	.string "The ground absorbs rainwater, and\n"
 	.string "trees grow by drinking that water...\p"
-	.string "Our FORTREE CITY exists because\n"
+	.string "Our Passo Vecchio exists because\n"
 	.string "there's both water and soil.$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:: @ 816770E
@@ -51,12 +51,12 @@ FortreeCity_Text_UsedDevonScopePokemonFled:: @ 81678CB
 	.string "The startled POKéMON fled!$"
 
 FortreeCity_Text_CitySign:: @ 816792F
-	.string "FORTREE CITY\n"
+	.string "Passo Vecchio\n"
 	.string "“The treetop city that frolics with\l"
 	.string "nature.”$"
 
 FortreeCity_Text_GymSign:: @ 8167969
-	.string "FORTREE CITY POKéMON GYM\n"
+	.string "Passo Vecchio POKéMON GYM\n"
 	.string "LEADER: WINONA\p"
 	.string "“The bird user taking flight into\n"
 	.string "the world.”$"

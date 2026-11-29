@@ -34,16 +34,16 @@ VerdanturfTown_Text_GuyTryingToBustThroughCave:: @ 816CD4D
 	.string "bust up boulders so he can bust out\l"
 	.string "through to the other side.\p"
 	.string "It'd be great if we could go through...\n"
-	.string "It'll make it easy to visit RUSTBORO.$"
+	.string "It'll make it easy to visit Cutro.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:: @ 816CE30
 	.string "That cave next to the POKéMON MART\n"
 	.string "is now a tunnel to the other side.\p"
 	.string "It's great - it's easy to go shop for new\n"
-	.string "DEVON products in RUSTBORO now.$"
+	.string "DEVON products in Cutro now.$"
 
 VerdanturfTown_Text_TownSign:: @ 816CEC0
-	.string "VERDANTURF TOWN\p"
+	.string "Cirò\p"
 	.string "“The windswept highlands with the\n"
 	.string "sweet fragrance of grass.”$"
 
@@ -57,6 +57,6 @@ VerdanturfTown_Text_ContestHallSign:: @ 816CF1B
 
 VerdanturfTown_Text_RusturfTunnelSign:: @ 816CF6D
 	.string "RUSTURF TUNNEL\n"
-	.string "“Linking RUSTBORO and VERDANTURF\p"
+	.string "“Linking Cutro and Cirò\p"
 	.string "“The tunnel project has been\n"
 	.string "canceled.”$"

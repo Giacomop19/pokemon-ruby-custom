@@ -31,10 +31,10 @@ Route116_Text_170556:: @ 8170556
 
 Route116_Text_1705AE:: @ 81705AE
 	.string "Oh! It's you!\p"
-	.string "You're that person who not only helped\n"
-	.string "me in PETALBURG WOODS, but also got\l"
-	.string "back my stolen package and then even\l"
-	.string "graciously delivered it to SLATEPORT!\p"
+	.string "You're that person who not only helped me\n"
+	.string "in Papanice Woods, but also got back my\l"
+	.string "stolen package and then even graciously\l"
+	.string "delivered it to Petilia Policastro!\p"
 	.string "CAPT. STERN informed us that the\n"
 	.string "package arrived, too!\p"
 	.string "I thank you very, very much!\p"
@@ -50,7 +50,7 @@ Route116_Text_1705AE:: @ 81705AE
 
 Route116_Text_1707B8:: @ 81707B8
 	.string "Our new POKé BALL will be available\n"
-	.string "at the POKéMON MART in RUSTBORO.\p"
+	.string "at the POKéMON MART in Cutro.\p"
 	.string "Please do try it out!\n"
 	.string "Thank you and bye-bye!$"
 
@@ -91,11 +91,11 @@ Route116_Text_170A03:: @ 8170A03
 
 Route116_Text_170A46:: @ 8170A46
 	.string "ROUTE 116\n"
-	.string "{0x7B} RUSTBORO CITY$"
+	.string "{0x7B} Cutro$"
 
 Route116_Text_170A60:: @ 8170A60
 	.string "RUSTURF TUNNEL\n"
-	.string "“Linking RUSTBORO and VERDANTURF\p"
+	.string "“Linking Cutro and Cirò\p"
 	.string "“The tunnel project has been\n"
 	.string "canceled.”$"
 

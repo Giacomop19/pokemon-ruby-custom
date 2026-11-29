@@ -3,8 +3,8 @@ Route110_Text_16E6C0:: @ 816E6C0
 	.string "secret for now.$"
 
 Route110_Text_16E6F2:: @ 816E6F2
-	.string "I want to get going to SLATEPORT and\n"
-	.string "kick up a ruckus!$"
+	.string "I want to get going to Petilia Policastro\n"
+	.string "and kick up a ruckus!$"
 
 Route110_Text_16E729:: @ 816E729
 	.string "This is my first job after joining\n"
@@ -109,9 +109,9 @@ Route110_Text_16EE74:: @ 816EE74
 
 Route110_Text_16EEF6:: @ 816EEF6
 	.string "Which should I choose?\p"
-	.string "Make a beeline for MAUVILLE on\n"
-	.string "CYCLING ROAD, or take the low road\l"
-	.string "and look for POKéMON?$"
+	.string "Make a beeline for Isola di Capo Rizzuto\n"
+	.string "on CYCLING ROAD, or take the low road and\l"
+	.string "look for POKéMON?$"
 
 Route110_Text_16EF65:: @ 816EF65
 	.string "Number of collisions:\n"
@@ -151,10 +151,10 @@ Route110_Text_16F139:: @ 816F139
 
 Route110_Text_16F1D0:: @ 816F1D0
 	.string "This is CYCLING ROAD.\p"
-	.string "If you were to ride from MAUVILLE to\n"
-	.string "SLATEPORT on a MACH BIKE, you would\l"
-	.string "be rated for the number of collisions\l"
-	.string "and your total time.$"
+	.string "If you were to ride from Isola di Capo\n"
+	.string "Rizzuto to Petilia Policastro on a MACH\l"
+	.string "BIKE, you would be rated for the number\l"
+	.string "of collisions and your total time.$"
 
 Route110_Text_16F26A:: @ 816F26A
 	.string "Regardless of the results, I count on\n"
@@ -170,7 +170,7 @@ Route110_Text_16F2C4:: @ 816F2C4
 
 Route110_Text_16F381:: @ 816F381
 	.string "ROUTE 110\n"
-	.string "{0x7A} SLATEPORT CITY$"
+	.string "{0x7A} Petilia Policastro$"
 
 Route110_Text_16F39C:: @ 816F39C
 	.string "SEASIDE CYCLING ROAD$"
@@ -188,7 +188,7 @@ Route110_Text_16F3FF:: @ 816F3FF
 
 Route110_Text_16F40F:: @ 816F40F
 	.string "ROUTE 110\n"
-	.string "{0x79} MAUVILLE CITY$"
+	.string "{0x79} Isola di Capo Rizzuto$"
 
 Route110_Text_16F429:: @ 816F429
 	.string "TRAINER TIPS\p"

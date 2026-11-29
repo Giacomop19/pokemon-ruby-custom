@@ -14,7 +14,7 @@ u8 gEasyChatGroupWords_Events[] = _(
                                     "HALL OF FAME$"
                                     "EVOLUTION$"
                                     "HYPER$"
-                                    "BATTLE TOWER$"
+                                    "Gioia Tauro$"
                                     "LEADERS$"
                                     "BATTLE ROOM$"
                                     "HIDDEN$"

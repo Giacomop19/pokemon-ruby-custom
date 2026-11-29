@@ -22,6 +22,6 @@ RustboroCity_CuttersHouse_Text_ExplainCut:: @ 81851C9
 
 RustboroCity_CuttersHouse_Text_DadHelpedClearLandOfTrees:: @ 81852B3
 	.string "When they were expanding the city of\n"
-	.string "RUSTBORO, my dad helped out.\p"
+	.string "Cutro, my dad helped out.\p"
 	.string "He made his POKéMON use CUT to clear\n"
 	.string "the land of trees.$"

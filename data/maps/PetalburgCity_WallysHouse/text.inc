@@ -6,7 +6,7 @@ PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally:: @ 8179805
 	.string "He's been frail and sickly ever\n"
 	.string "since he was a baby.\p"
 	.string "We've sent him to stay with my relatives\n"
-	.string "in VERDANTURF TOWN for a while.\p"
+	.string "in Cirò for a while.\p"
 	.string "The air is a lot cleaner there\n"
 	.string "than it is here.\p"
 	.string "What's that? Where's WALLY?\n"
@@ -20,7 +20,7 @@ PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:: @ 8179975
 PetalburgCity_WallysHouse_Text_WallyHasBecomeHealthy:: @ 8179996
 	.string "Hi there, {PLAYER}{KUN}!\p"
 	.string "Our WALLY's become very healthy\n"
-	.string "since he went to VERDANTURF TOWN.\p"
+	.string "since he went to Cirò.\p"
 	.string "We owe it all to you!\p"
 	.string "When WALLY left town, you helped\n"
 	.string "him catch a POKéMON, right?\p"
@@ -42,8 +42,8 @@ PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:: @ 8179B5B
 	.string "I'm looking forward to that.$"
 
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:: @ 8179B92
-	.string "Oh? You met WALLY in EVER GRANDE\n"
-	.string "CITY?\p"
+	.string "Oh? You met WALLY in Capocolonna\n"
+	.string "?\p"
 	.string "Oh, {PLAYER}{KUN}, don't be silly.\p"
 	.string "He may have gotten healthy, but he\n"
 	.string "can't go somewhere far away like\l"
@@ -64,7 +64,7 @@ PetalburgCity_WallysHouse_Text_HusbandHasSomethingForYou:: @ 8179CA1
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:: @ 8179D12
 	.string "I want you to keep this a secret\n"
 	.string "from my husband...\p"
-	.string "But our WALLY left VERDANTURF TOWN\n"
+	.string "But our WALLY left Cirò\n"
 	.string "without telling anyone.\p"
 	.string "You know, WALLY is frail, but\n"
 	.string "he's surprisingly strong-willed.\p"

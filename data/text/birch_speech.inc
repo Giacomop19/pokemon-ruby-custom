@@ -41,7 +41,7 @@ gBirchSpeech_SoItsPlayer:: @ 81C7017
 gBirchSpeech_AhOkayYouArePlayer:: @ 81C7025
 	.string "Ah, okay!\p"
 	.string "You're {PLAYER}{KUN} who's moving to my\n"
-	.string "hometown of LITTLEROOT.\l"
+	.string "hometown of Kroton.\l"
 	.string "I get it now!$"
 
 gBirchSpeech_AreYouReady:: @ 81C7074

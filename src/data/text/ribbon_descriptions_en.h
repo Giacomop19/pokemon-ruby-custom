@@ -35,13 +35,13 @@ const u8 gRibbonDescriptionPart1_Winning[] = _(
     "RIBBON for clearing LV50");
 
 const u8 gRibbonDescriptionPart2_Winning[] = _(
-    "at the BATTLE TOWER.");
+    "at Gioia Tauro.");
 
 const u8 gRibbonDescriptionPart1_Victory[] = _(
     "Won for clearing LV100");
 
 const u8 gRibbonDescriptionPart2_Victory[] = _(
-    "at the BATTLE TOWER.");
+    "at Gioia Tauro.");
 
 const u8 gRibbonDescriptionPart1_Artist[] = _(
     "RIBBON for being chosen");

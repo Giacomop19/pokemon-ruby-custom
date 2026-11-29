@@ -5,12 +5,12 @@
 u16 gEasyChatGroupOrder_Events[] = {
     0,
     14,
-    12,
     3,
     17,
     4,
     1,
     10,
+    12,
     9,
     15,
     11,

@@ -56,7 +56,7 @@ RustboroCity_Gym_Text_TommyPostBattle:: @ 8183E98
 	.string "You'd better be on your guard!$"
 
 RustboroCity_Gym_Text_RoxanneIntro:: @ 8183EE5
-	.string "Hello, I am ROXANNE, the RUSTBORO\n"
+	.string "Hello, I am ROXANNE, the Cutro\n"
 	.string "POKéMON GYM LEADER.\p"
 	.string "I became a GYM LEADER so that I may\n"
 	.string "apply what I learned at the POKéMON\l"
@@ -103,9 +103,9 @@ RustboroCity_Gym_Text_RoxannePostBattle:: @ 8184252
 	.string "learn many things.$"
 
 RustboroCity_Gym_Text_GymStatue:: @ 81842CC
-	.string "RUSTBORO CITY POKéMON GYM$"
+	.string "Cutro POKéMON GYM$"
 
 RustboroCity_Gym_Text_GymStatueCertified:: @ 81842E6
-	.string "RUSTBORO CITY POKéMON GYM\p"
+	.string "Cutro POKéMON GYM\p"
 	.string "ROXANNE'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

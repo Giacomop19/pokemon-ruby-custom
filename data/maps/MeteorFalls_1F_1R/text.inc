@@ -74,7 +74,7 @@ MeteorFalls_1F_1R_Text_1937EB:: @ 81937EB
 	.string "I... I'm COZMO...\n"
 	.string "I'm a PROFESSOR...\p"
 	.string "I usually study METEORITES in\n"
-	.string "FALLARBOR TOWN...\p"
+	.string "Le Castella...\p"
 	.string "Then some people from TEAM {EVIL_TEAM}\n"
 	.string "made me guide them to METEOR FALLS...\p"
 	.string "They promised me that they would\n"

@@ -6,10 +6,10 @@ UnknownString_81C5070: @ 81C5070
 	.string "DAD: I guess this is a PASS for a ship.\n"
 	.string "But I've never seen this ship before.\p"
 	.string "You should find out what this is about\n"
-	.string "in LILYCOVE.$"
+	.string "in Al Gesù.$"
 
 EventTicket_Text_ThatPass:: @ 81C50F2
-	.string "The ferry to SLATEPORT is...\p"
+	.string "The ferry to Petilia Policastro is...\p"
 	.string "Oh?\n"
 	.string "That PASS...$"
 
@@ -26,7 +26,7 @@ EventTicket_Text_ShowEonTicket:: @ 81C5120
 SouthernIsland_Exterior_Text_1C5215:: @ 81C5215
 	.string "Aye, mate, there's nothing here to\n"
 	.string "see or do on this forgettable island.\p"
-	.string "What say we sail back to LILYCOVE?$"
+	.string "What say we sail back to Al Gesù?$"
 
 SouthernIsland_Exterior_Text_1C5281:: @ 81C5281
 	.string "Aye, right, then!\n"

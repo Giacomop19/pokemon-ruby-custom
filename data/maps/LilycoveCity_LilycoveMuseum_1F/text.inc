@@ -1,5 +1,5 @@
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:: @ 8187348
-	.string "Welcome to LILYCOVE MUSEUM.\p"
+	.string "Welcome to Al Gesù MUSEUM.\p"
 	.string "Please take the time to enjoy our\n"
 	.string "collection of fantastic artwork\l"
 	.string "featuring POKéMON.$"
@@ -124,7 +124,7 @@ LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:: @ 8187B04
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:: @ 8187B7F
 	.string "The ART MUSEUM has become a favorite\n"
 	.string "tourist destination.\p"
-	.string "It's great for LILYCOVE...\n"
+	.string "It's great for Al Gesù...\n"
 	.string "No, great for the HOENN region!\p"
 	.string "This is what I've heard - a lone TRAINER\n"
 	.string "procured all the paintings upstairs.$"

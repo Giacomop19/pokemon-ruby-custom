@@ -38,7 +38,7 @@ SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:: @ 817E36F
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:: @ 817E3A9
 	.string "If our goons didn't bungle things\n"
-	.string "in RUSTBORO, we wouldn't be here!$"
+	.string "in Cutro, we wouldn't be here!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:: @ 817E3ED
 	.string "I didn't have ¥50, so it took a long\n"

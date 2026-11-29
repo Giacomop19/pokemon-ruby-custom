@@ -54,7 +54,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:: @ 819D6EC
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:: @ 819D745
 	.string "MECHADOLL 2 QUIZ.\p"
 	.string "The DEVON RESEARCHER was looking for\n"
-	.string "what POKéMON in PETALBURG WOODS?$"
+	.string "what POKéMON in Papanice Woods?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough2: @ 819D79D
 	.string "CONGRATULATIONS. CORRECT YOU ARE.\n"
@@ -91,18 +91,18 @@ Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:: @ 819D93D
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:: @ 819D987
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "RUSTBORO GYM LEADER ROXANNE used a\n"
+	.string "Cutro GYM LEADER ROXANNE used a\n"
 	.string "GEODUDE. Was it male or female?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:: @ 819D9DC
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In DEWFORD HALL, were there more men\n"
-	.string "or women?$"
+	.string "In Steccato di Cutro HALL, were there\n"
+	.string "more men or women?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:: @ 819DA1D
 	.string "MECHADOLL 4 QUIZ.\p"
-	.string "The first TRAINER in DEWFORD GYM was\n"
-	.string "male or female?$"
+	.string "The first TRAINER in Steccato di Cutro\n"
+	.string "GYM was male or female?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough4: @ 819DA64
 	.string "CONGRATULATIONS. CORRECT YOU ARE.\n"
@@ -127,7 +127,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:: @ 819DB43
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3:: @ 819DB97
 	.string "MECHADOLL 5 QUIZ.\p"
 	.string "How many signs are there in\n"
-	.string "LILYCOVE CITY?$"
+	.string "Al Gesù?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough5: @ 819DBD4
 	.string "CONGRATULATIONS. CORRECT YOU ARE.\n"

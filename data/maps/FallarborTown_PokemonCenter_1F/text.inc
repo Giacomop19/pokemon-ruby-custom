@@ -22,6 +22,6 @@ FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:: @ 817768C
 	.string "of town will know.$"
 
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:: @ 81776F5
-	.string "In the fields of FALLARBOR, we plant\n"
+	.string "In the fields of Le Castella, we plant\n"
 	.string "seedlings of hardy trees that thrive\l"
 	.string "even in volcanic ash.$"

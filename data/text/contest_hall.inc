@@ -61,7 +61,7 @@ FallarborTown_ContestLobby_Text_1A6340:: @ 81A6340
 	.string "Anyone with a CONTEST PASS may enter.\p"
 	.string "You may obtain a CONTEST PASS at the\n"
 	.string "NORMAL RANK CONTEST HALL in\l"
-	.string "VERDANTURF TOWN free of charge.\p"
+	.string "Cirò free of charge.\p"
 	.string "Please obtain a CONTEST PASS and\n"
 	.string "come again.$"
 
@@ -71,7 +71,7 @@ LilycoveCity_ContestLobby_Text_RegistrationsFromFourNeedContestPass:: @ 81A63F4
 	.string "Anyone with a CONTEST PASS may enter.\p"
 	.string "You may obtain a CONTEST PASS at the\n"
 	.string "NORMAL RANK CONTEST HALL in\l"
-	.string "VERDANTURF TOWN free of charge.\p"
+	.string "Cirò free of charge.\p"
 	.string "Please obtain a CONTEST PASS and\n"
 	.string "come again.$"
 

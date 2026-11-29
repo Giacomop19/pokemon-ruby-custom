@@ -19,7 +19,7 @@ MossdeepCity_StevensHouse_Text_ExplainDive:: @ 818DB22
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:: @ 818DC25
 	.string "STEVEN: Apparently, there's an\n"
 	.string "underwater cavern between\l"
-	.string "MOSSDEEP and SOOTOPOLIS.\p"
+	.string "Petilia Policastro and Botricello.\p"
 	.string "You know, the one that CAPT. STERN\n"
 	.string "found in his submarine.\p"
 	.string "An underwater cavern...\p"

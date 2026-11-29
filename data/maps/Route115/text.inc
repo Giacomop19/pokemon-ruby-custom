@@ -6,8 +6,8 @@ Route115_Text_170273:: @ 8170273
 
 Route115_Text_1702E7:: @ 81702E7
 	.string "ROUTE 115\n"
-	.string "{0x7A} RUSTBORO CITY$"
+	.string "{0x7A} Cutro$"
 
 Route115_Text_170301:: @ 8170301
 	.string "METEOR FALLS\n"
-	.string "FALLARBOR TOWN THROUGH HERE$"
+	.string "Le Castella THROUGH HERE$"

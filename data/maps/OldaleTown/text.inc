@@ -51,5 +51,5 @@ OldaleTown_Text_BrendanLetsGoBack:: @ 816B1BE
 	.string "{PLAYER}, you should hustle back, too.$"
 
 OldaleTown_Text_TownSign:: @ 816B20E
-	.string "OLDALE TOWN\n"
+	.string "Mesoraca\n"
 	.string "“Where things start off scarce.”$"

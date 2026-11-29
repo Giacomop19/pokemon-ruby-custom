@@ -3,8 +3,8 @@ SSTidalRooms_Text_19956B:: @ 819956B
 	.string "Let's take a rest.$"
 
 SSTidalRooms_Text_19958A:: @ 819958A
-	.string "Go back and forth between LILYCOVE\n"
-	.string "and SLATEPORT, that's what I do.\p"
+	.string "Go back and forth between Al Gesù\n"
+	.string "and Petilia Policastro, that's what I do.\p"
 	.string "It's my hobby - going from port to port\n"
 	.string "to take in POKéMON CONTESTS.$"
 

@@ -56,9 +56,9 @@ Route103_Text_16D950:: @ 816D950
 
 Route103_Text_16D996:: @ 816D996
 	.string "If you cross the sea from here,\n"
-	.string "it'll be a shortcut to OLDALE TOWN.\p"
+	.string "it'll be a shortcut to Mesoraca.\p"
 	.string "Fufufu, that's useful, isn't it?$"
 
 Route103_Text_16D9FB:: @ 816D9FB
 	.string "ROUTE 103\n"
-	.string "{0x7A} OLDALE TOWN$"
+	.string "{0x7A} Mesoraca$"

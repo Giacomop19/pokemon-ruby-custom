@@ -34,7 +34,7 @@ LilycoveCity_Text_MayDefeat:: @ 8167BD5
 
 LilycoveCity_Text_MayGoingBackToLittleroot:: @ 8167C6B
 	.string "MAY: I'm thinking of going back to\n"
-	.string "LITTLEROOT soon.\p"
+	.string "Kroton soon.\p"
 	.string "I've caught a decent group of POKéMON,\n"
 	.string "and my POKéDEX is coming along, so\l"
 	.string "I'm going home to show my dad.$"
@@ -60,7 +60,7 @@ LilycoveCity_Text_MayYouGoingToPokemonLeague:: @ 8167DDD
 
 LilycoveCity_Text_MayYouGoingToBattleTower:: @ 8167EAA
 	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Are you taking the BATTLE TOWER\n"
+	.string "Are you taking the Gioia Tauro\n"
 	.string "challenge?\p"
 	.string "Or, are you going to complete your\n"
 	.string "POKéDEX?\p"
@@ -96,7 +96,7 @@ LilycoveCity_Text_BrendanDefeat:: @ 81680E4
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:: @ 8168149
 	.string "BRENDAN: I...\n"
-	.string "I plan on going home to LITTLEROOT.\p"
+	.string "I plan on going home to Kroton.\p"
 	.string "You know I'm helping out my dad on his\n"
 	.string "POKéDEX. It's coming together pretty\l"
 	.string "decently, so I should go show him.$"
@@ -120,11 +120,11 @@ LilycoveCity_Text_BrendanYouGoingToPokemonLeague:: @ 8168282
 LilycoveCity_Text_BrendanYouGoingToBattleTower:: @ 816835A
 	.string "{PLAYER}, what are you going to do?\p"
 	.string "Since you're that strong, are you\n"
-	.string "taking the BATTLE TOWER challenge?\p"
+	.string "taking the Gioia Tauro challenge?\p"
 	.string "Heh, even me - if I trained my POKéMON\n"
 	.string "a bit more, I should be stronger than\l"
 	.string "you, {PLAYER}.\l"
-	.string "Maybe I will go to the BATTLE TOWER.\p"
+	.string "Maybe I will go to Gioia Tauro.\p"
 	.string "Well, anyway, hang in there!$"
 
 LilycoveCity_Text_MovedLootIntoHideoutToday:: @ 8168455
@@ -248,7 +248,7 @@ LilycoveCity_Text_EvilTeamLotGoneForGood:: @ 8168D15
 	.string "have gone away for good.$"
 
 LilycoveCity_Text_CitySign:: @ 8168DA9
-	.string "LILYCOVE CITY\p"
+	.string "Al Gesù\p"
 	.string "“Where the land ends and the\n"
 	.string "sea begins.”$"
 
@@ -260,27 +260,27 @@ LilycoveCity_Text_ContestHallSign:: @ 8168DE1
 LilycoveCity_Text_MotelSign:: @ 8168E2F
 	.string "COVE LILY MOTEL\p"
 	.string "“Remember us as COVE LILY of\n"
-	.string "LILYCOVE.”$"
+	.string "Al Gesù.”$"
 
 LilycoveCity_Text_MuseumSign:: @ 8168E67
-	.string "LILYCOVE MUSEUM\p"
+	.string "Al Gesù MUSEUM\p"
 	.string "“POKéMON Masterpiece Collection\n"
 	.string "on exhibit!”$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit:: @ 8168EA4
-	.string "LILYCOVE MUSEUM\p"
+	.string "Al Gesù MUSEUM\p"
 	.string "“{PLAYER}'s POKéMON Collection\n"
 	.string "on exhibit!”$"
 
 LilycoveCity_Text_HarborSignUnderConstruction:: @ 8168EDA
-	.string "LILYCOVE CITY HARBOR\p"
+	.string "Al Gesù HARBOR\p"
 	.string "“The ferry S.S. TIDAL is under\n"
-	.string "construction in SLATEPORT CITY.\p"
+	.string "construction in Petilia Policastro.\p"
 	.string "“Service is scheduled to begin\n"
 	.string "shortly.”$"
 
 LilycoveCity_Text_HarborSign:: @ 8168F57
-	.string "LILYCOVE CITY HARBOR\p"
+	.string "Al Gesù HARBOR\p"
 	.string "“Enjoy a delightful cruise on the\n"
 	.string "ferry S.S. TIDAL.”$"
 
@@ -290,7 +290,7 @@ LilycoveCity_Text_TrainerFanClubSign:: @ 8168FA1
 	.string "all over the sign...$"
 
 LilycoveCity_Text_DepartmentStoreSign:: @ 8168FF3
-	.string "LILYCOVE DEPARTMENT STORE\p"
+	.string "Al Gesù DEPARTMENT STORE\p"
 	.string "“Overflowing with great merchandise\n"
 	.string "and excitement!\p"
 	.string "“A great place to find that something\n"

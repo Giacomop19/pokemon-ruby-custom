@@ -14,11 +14,11 @@ Route117_Text_170CEB:: @ 8170CEB
 
 Route117_Text_170D02:: @ 8170D02
 	.string "ROUTE 117\n"
-	.string "{0x7B} VERDANTURF TOWN$"
+	.string "{0x7B} Cirò$"
 
 Route117_Text_170D1E:: @ 8170D1E
 	.string "ROUTE 117\n"
-	.string "{0x7C} MAUVILLE CITY$"
+	.string "{0x7C} Isola di Capo Rizzuto$"
 
 Route117_Text_170D38:: @ 8170D38
 	.string "POKéMON DAY CARE\n"

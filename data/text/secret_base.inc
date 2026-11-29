@@ -40,7 +40,7 @@ SecretBase_Text_RegistryInfo: @ 81A3AA2
 
 SecretBase_Text_BattleTowerShield: @ 81A3B5B
 	.string "A shield of {STR_VAR_2} that marks winning\n"
-	.string "{STR_VAR_1} times in a row at the BATTLE TOWER.$"
+	.string "{STR_VAR_1} times in a row at Gioia Tauro.$"
 
 SecretBase_Text_ToyTV: @ 81A3BA4
 	.string "A realistic toy TV. It could be easily\n"

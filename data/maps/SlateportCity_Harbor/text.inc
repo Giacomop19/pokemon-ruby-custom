@@ -23,10 +23,10 @@ SlateportCity_Harbor_Text_SailAnotherTime:: @ 817FB5F
 	.string "Please sail with us another time!$"
 
 SlateportCity_Harbor_Text_LilycoveItIs:: @ 817FB81
-	.string "LILYCOVE CITY it is, then!$"
+	.string "Al Gesù it is, then!$"
 
 SlateportCity_Harbor_Text_BattleTowerItIs:: @ 817FB9C
-	.string "BATTLE TOWER it is, then!$"
+	.string "Gioia Tauro it is, then!$"
 
 SlateportCity_Harbor_Text_PleaseBoardFerry:: @ 817FBB6
 	.string "Please board the ferry and wait for\n"
@@ -61,7 +61,7 @@ SlateportCity_Harbor_Text_YouAgainHideoutInLilycove:: @ 817FD7D
 	.string "But now...\n"
 	.string "No one can stop us! No one!\p"
 	.string "Or, will you follow us back to our\n"
-	.string "HIDEOUT in LILYCOVE CITY?\p"
+	.string "HIDEOUT in Al Gesù?\p"
 	.string "Fwahahahaha...$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:: @ 817FE60
@@ -84,7 +84,7 @@ SlateportCity_Harbor_Text_EvilTeamLeftNeedDive:: @ 817FF35
 	.string "You would need a POKéMON that knows\n"
 	.string "how to DIVE...\p"
 	.string "Perhaps if you went out to\n"
-	.string "MOSSDEEP CITY...\p"
+	.string "Petilia Policastro...\p"
 	.string "A lot of divers live out there, so\n"
 	.string "someone might teach you...$"
 
@@ -94,7 +94,7 @@ SlateportCity_Harbor_Text_NeedDiveToCatchSub:: @ 81800A0
 	.string "You would need a POKéMON that knows\n"
 	.string "how to DIVE...\p"
 	.string "Perhaps if you went out to\n"
-	.string "MOSSDEEP CITY...\p"
+	.string "Petilia Policastro...\p"
 	.string "A lot of divers live out there, so\n"
 	.string "someone might teach you...$"
 

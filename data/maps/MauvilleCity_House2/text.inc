@@ -1,8 +1,8 @@
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:: @ 818244E
 	.string "If I had a BIKE, it'd be easy to cycle to\n"
-	.string "SLATEPORT for some shopping.\p"
+	.string "Petilia Policastro for some shopping.\p"
 	.string "I'd be able to buy HARBOR MAIL at the\n"
-	.string "POKéMON MART in SLATEPORT...$"
+	.string "POKéMON MART in Petilia Policastro...$"
 
 MauvilleCity_House2_Text_TradeHarborMailForCoinCase:: @ 81824D8
 	.string "Oh! You have HARBOR MAIL?\n"

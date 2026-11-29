@@ -9,7 +9,7 @@ PetalburgWoods_Text_194D92:: @ 8194D92
 
 PetalburgWoods_Text_194DED:: @ 8194DED
 	.string "I was going to ambush you, but you\n"
-	.string "had to dawdle in PETALBURG WOODS\l"
+	.string "had to dawdle in Papanice Woods\l"
 	.string "forever, didn't you?\p"
 	.string "I got sick of waiting, so here I am!$"
 
@@ -39,7 +39,7 @@ PetalburgWoods_Text_194FA4:: @ 8194FA4
 	.string "I wish I could say that, but I'm out of\n"
 	.string "POKéMON...\p"
 	.string "And, hey, we of TEAM {EVIL_TEAM} are also\n"
-	.string "after something in RUSTBORO.\p"
+	.string "after something in Cutro.\p"
 	.string "I'll let you go today!$"
 
 PetalburgWoods_Text_19507E:: @ 819507E
@@ -53,7 +53,7 @@ PetalburgWoods_Text_19507E:: @ 819507E
 PetalburgWoods_Text_19510A:: @ 819510A
 	.string "Didn't that TEAM {EVIL_TEAM} thug say\n"
 	.string "they were after something in\l"
-	.string "RUSTBORO, too?$"
+	.string "Cutro, too?$"
 
 PetalburgWoods_Text_195153:: @ 8195153
 	.string "Uh-oh! It's a crisis!\n"
@@ -114,7 +114,7 @@ PetalburgWoods_Text_19542B:: @ 819542B
 
 PetalburgWoods_Text_19549E:: @ 819549E
 	.string "Oh, neat!\n"
-	.string "That's the BADGE from RUSTBORO GYM!\p"
+	.string "That's the BADGE from Cutro GYM!\p"
 	.string "You must be a TRAINER.\n"
 	.string "You should try using this item.$"
 

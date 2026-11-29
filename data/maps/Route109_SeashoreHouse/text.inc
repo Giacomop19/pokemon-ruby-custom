@@ -64,8 +64,8 @@ Route109_SeashoreHouse_Text_19B869:: @ 819B869
 	.string "I can accept that loss, matey!$"
 
 Route109_SeashoreHouse_Text_19B89F:: @ 819B89F
-	.string "Whenever I'm in SLATEPORT, I enjoy\n"
-	.string "hot battles and ice-cold SODA POP!$"
+	.string "Whenever I'm in Petilia Policastro, I\n"
+	.string "enjoy hot battles and ice-cold SODA POP!$"
 
 Route109_SeashoreHouse_Text_19B8E5:: @ 819B8E5
 	.string "Boring battles aren't worth the effort.\p"

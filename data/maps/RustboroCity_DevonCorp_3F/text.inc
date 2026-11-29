@@ -6,12 +6,12 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:: @ 818320B
 	.string "but twice!\p"
 	.string "I have a favor to ask of an amazing\n"
 	.string "person like you.\p"
-	.string "I understand that you're delivering\n"
-	.string "a package to SLATEPORT's SHIPYARD.\p"
+	.string "I understand that you're delivering a\n"
+	.string "package to Petilia Policastro's SHIPYARD.\p"
 	.string "Well, on the way, could you stop off in\n"
-	.string "DEWFORD TOWN?\p"
+	.string "Steccato di Cutro?\p"
 	.string "I was hoping that you'd deliver a LETTER\n"
-	.string "to STEVEN in DEWFORD.$"
+	.string "to STEVEN in Steccato di Cutro.$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:: @ 818337E
 	.string "MR. STONE: Now, you should know that\n"
@@ -30,8 +30,8 @@ RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenav:: @ 8183439
 	.string "It's an indispensable tool for any\n"
 	.string "TRAINER on an adventure.\p"
 	.string "It has a map of the HOENN region.\p"
-	.string "You can check the locations of\n"
-	.string "DEWFORD and SLATEPORT easily!$"
+	.string "You can check the locations of Steccato\n"
+	.string "di Cutro and Petilia Policastro easily!$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:: @ 818351E
 	.string "MR. STONE: I'm counting on you!$"
@@ -68,7 +68,7 @@ RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:: @ 818374C
 	.string "Um... By the way, that parcel you got\n"
 	.string "back for us...\p"
 	.string "Could I get you to deliver that to the\n"
-	.string "SHIPYARD in SLATEPORT?\p"
+	.string "SHIPYARD in Petilia Policastro?\p"
 	.string "It would be awful if those robbers\n"
 	.string "tried to take it again.\p"
 	.string "Uh... Hehehe, so, uh, could I count\n"
@@ -85,8 +85,8 @@ RustboroCity_DevonCorp_3F_Text_PleaseGoAhead:: @ 818394A
 	.string "Please, go ahead.$"
 
 RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:: @ 818395C
-	.string "If you visit the SHIPYARD in SLATEPORT,\n"
-	.string "you should go see CAPT. STERN.$"
+	.string "If you visit the SHIPYARD in Petilia\n"
+	.string "Policastro, you should go see CAPT. STERN.$"
 
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:: @ 81839A3
 	.string "DEVON's new products, the REPEAT BALL\n"

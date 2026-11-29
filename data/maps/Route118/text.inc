@@ -1,6 +1,7 @@
 Route118_Text_170D66:: @ 8170D66
 	.string "STEVEN: Hi!\p"
-	.string "You're that TRAINER I met in DEWFORD!\p"
+	.string "You're that TRAINER I met in Steccato di\n"
+	.string "Cutro!\p"
 	.string "... ... ... ... ... ... ... ...\n"
 	.string "... ... ... ... ... ... ... ...\p"
 	.string "Oh, okay, you're {PLAYER}{KUN}.\n"
@@ -48,7 +49,7 @@ Route118_Text_170FFE:: @ 8170FFE
 
 Route118_Text_17108B:: @ 817108B
 	.string "ROUTE 118\n"
-	.string "{0x7B} MAUVILLE CITY$"
+	.string "{0x7B} Isola di Capo Rizzuto$"
 
 Route118_Text_1710A5:: @ 81710A5
 	.string "ROUTE 118\n"

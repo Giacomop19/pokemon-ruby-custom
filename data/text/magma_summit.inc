@@ -46,7 +46,7 @@ MtPyre_Summit_Text_1B5EEC:: @ 81B5EEC
 	.string "Fufufu... Finally, I can realize my\n"
 	.string "grand design...\p"
 	.string "Come on, crew!\n"
-	.string "It's SLATEPORT next!$"
+	.string "It's Petilia Policastro next!$"
 
 MtPyre_Summit_Text_1B5FE6:: @ 81B5FE6
 	.string "Oh, no...\n"
@@ -74,7 +74,7 @@ MtPyre_Summit_Text_1B617B:: @ 81B617B
 	.string "becalmed the raging GROUDON...\l"
 	.string "It is the RED ORB you bear.\p"
 	.string "That RED ORB was found buried inside\n"
-	.string "the CAVE OF ORIGIN in SOOTOPOLIS...\p"
+	.string "the CAVE OF ORIGIN in Botricello...\p"
 	.string "There is perhaps a link between\n"
 	.string "GROUDON and the CAVE OF ORIGIN...$"
 

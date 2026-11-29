@@ -1,6 +1,6 @@
 SootopolisCity_MonSizeRecordHouse_Text_PleaseShowMeBigShroomish:: @ 81900F7
 	.string "Do you know the POKéMON SHROOMISH?\n"
-	.string "It's hardly ever seen in SOOTOPOLIS.\p"
+	.string "It's hardly ever seen in Botricello.\p"
 	.string "Anyway, I love big SHROOMISH.\n"
 	.string "The bigger the better.\p"
 	.string "But my younger brother, he says that\n"
@@ -48,7 +48,7 @@ SootopolisCity_MonSizeRecordHouse_Text_BiggestShroomishInHistory:: @ 81903C9
 
 SootopolisCity_MonSizeRecordHouse_Text_PleaseShowMeBigBarboach:: @ 8190431
 	.string "Do you know the POKéMON BARBOACH?\n"
-	.string "It's rarely seen in SOOTOPOLIS.\p"
+	.string "It's rarely seen in Botricello.\p"
 	.string "I love, I mean love, big BARBOACH!\p"
 	.string "My big brother says that SHROOMISH is\n"
 	.string "bigger.\p"

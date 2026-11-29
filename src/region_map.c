@@ -1426,8 +1426,8 @@ static void PrintFlyTargetName(void)
             {
                 if (FlagGet(sMultiPartMapSections[i].requiredFlag))
                 {
-                    Menu_DrawStdWindowFrame(16, 14, 29, 19);
-                    Menu_PrintText(gRegionMapState->regionMap.mapSectionName, 17, 15);
+                    Menu_DrawStdWindowFrame(MAP_SECTION_LABEL_LEFT, 14, 29, 19);
+                    Menu_PrintText(gRegionMapState->regionMap.mapSectionName, MAP_SECTION_LABEL_LEFT + 1, 15);
                     MenuPrint_RightAligned(sMultiPartMapSections[i].partNames[gRegionMapState->regionMap.everGrandeCityArea], 29, 17);
                     drawFrameDisabled = TRUE;
                 }
@@ -1437,16 +1437,16 @@ static void PrintFlyTargetName(void)
 
         if (!drawFrameDisabled)
         {
-            Menu_DrawStdWindowFrame(16, 16, 29, 19);
-            Menu_PrintText(gRegionMapState->regionMap.mapSectionName, 17, 17);
-            Menu_EraseWindowRect(16, 14, 29, 15);
+            Menu_DrawStdWindowFrame(MAP_SECTION_LABEL_LEFT, 16, 29, 19);
+            Menu_PrintText(gRegionMapState->regionMap.mapSectionName, MAP_SECTION_LABEL_LEFT + 1, 17);
+            Menu_EraseWindowRect(MAP_SECTION_LABEL_LEFT, 14, 29, 15);
         }
     }
     else
     {
-        Menu_DrawStdWindowFrame(16, 16, 29, 19);
-        Menu_PrintText(gRegionMapState->blankMapName, 17, 17);
-        Menu_EraseWindowRect(16, 14, 29, 15);
+        Menu_DrawStdWindowFrame(MAP_SECTION_LABEL_LEFT, 16, 29, 19);
+        Menu_PrintText(gRegionMapState->blankMapName, MAP_SECTION_LABEL_LEFT + 1, 17);
+        Menu_EraseWindowRect(MAP_SECTION_LABEL_LEFT, 14, 29, 15);
     }
 }
 
@@ -1665,8 +1665,8 @@ void debug_sub_8110CCC(void)
                 if (indent < 0)
                     indent = 0;
                 r7 = TRUE;
-                Menu_DrawStdWindowFrame(16, 14, 29, 19);
-                Menu_PrintText(gRegionMapState->regionMap.mapSectionName, 17, 15);
+                Menu_DrawStdWindowFrame(MAP_SECTION_LABEL_LEFT, 14, 29, 19);
+                Menu_PrintText(gRegionMapState->regionMap.mapSectionName, MAP_SECTION_LABEL_LEFT + 1, 15);
                 Menu_PrintText(sMultiPartMapSections[i].partNames[gRegionMapState->regionMap.everGrandeCityArea], 17 + indent, 17);
             }
             break;
@@ -1674,9 +1674,9 @@ void debug_sub_8110CCC(void)
     }
     if (!r7)
     {
-        Menu_DrawStdWindowFrame(16, 16, 29, 19);
-        Menu_PrintText(gRegionMapState->regionMap.mapSectionName, 17, 17);
-        Menu_EraseWindowRect(16, 14, 29, 15);
+        Menu_DrawStdWindowFrame(MAP_SECTION_LABEL_LEFT, 16, 29, 19);
+        Menu_PrintText(gRegionMapState->regionMap.mapSectionName, MAP_SECTION_LABEL_LEFT + 1, 17);
+        Menu_EraseWindowRect(MAP_SECTION_LABEL_LEFT, 14, 29, 15);
     }
 }
 

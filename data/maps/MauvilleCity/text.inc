@@ -57,7 +57,7 @@ MauvilleCity_Text_WallyDefeat:: @ 8165F38
 
 MauvilleCity_Text_WallyIllGoBackToVerdanturf:: @ 8165F85
 	.string "WALLY: UNCLE...\n"
-	.string "I'll go back to VERDANTURF...$"
+	.string "I'll go back to Cirò...$"
 
 MauvilleCity_Text_ThankYouNotEnoughToBattle:: @ 8165FB3
 	.string "{PLAYER}, thank you.\n"
@@ -79,7 +79,7 @@ MauvilleCity_Text_UncleVisitUsSometime:: @ 81660FA
 	.string "that you must be the TRAINER who kept\l"
 	.string "an eye out for WALLY when he caught\l"
 	.string "his POKéMON.\p"
-	.string "Why don't you visit us in VERDANTURF\n"
+	.string "Why don't you visit us in Cirò\n"
 	.string "sometime?\l"
 	.string "I'm sure WALLY would enjoy it.$"
 
@@ -89,19 +89,19 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:: @ 81661C1
 	.string "That's a good thing, wahahahaha!\p"
 	.string "Fine! I've decided!\n"
 	.string "I need a favor, {PLAYER}{KUN}!\p"
-	.string "MAUVILLE CITY has an underground\n"
-	.string "sector called NEW MAUVILLE.\p"
+	.string "Isola di Capo Rizzuto has an underground\n"
+	.string "sector called New Isola.\p"
 	.string "{PLAYER}{KUN}, I'd like you to go there and\n"
 	.string "switch off the GENERATOR.\p"
 	.string "The GENERATOR has been running a bit\n"
 	.string "haywire. It's getting unsafe.\p"
-	.string "Here, this is the KEY to get into NEW\n"
-	.string "MAUVILLE.$"
+	.string "Here, this is the KEY to get into\n"
+	.string "New Isola.$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:: @ 8166331
 	.string "WATTSON: Don't you worry about it.\n"
 	.string "It won't be a challenge to you.\p"
-	.string "The entrance to NEW MAUVILLE is just\n"
+	.string "The entrance to New Isola is just\n"
 	.string "a short SURF away from ROUTE 110.\p"
 	.string "That's it, then, you have my trust!\n"
 	.string "Wahahahaha!$"
@@ -141,11 +141,11 @@ MauvilleCity_Text_PokemonCanJumpYouOnBike:: @ 816662A
 	.string "POKéMON could jump you.$"
 
 MauvilleCity_Text_CitySign:: @ 8166665
-	.string "MAUVILLE CITY\n"
+	.string "Isola di Capo Rizzuto\n"
 	.string "“The bright and shiny city of fun!”$"
 
 MauvilleCity_Text_GymSign:: @ 8166697
-	.string "MAUVILLE CITY POKéMON GYM\n"
+	.string "Isola di Capo Rizzuto POKéMON GYM\n"
 	.string "LEADER: WATTSON\l"
 	.string "“The cheerfully electrifying man!”$"
 
@@ -156,7 +156,7 @@ MauvilleCity_Text_BikeShopSign:: @ 81666E4
 
 MauvilleCity_Text_GameCornerSign:: @ 816671C
 	.string "“The play spot for all!”\n"
-	.string "MAUVILLE GAME CORNER$"
+	.string "Isola di Capo Rizzuto GAME CORNER$"
 
 MauvilleCity_Text_ExplainTV:: @ 816674A
 	.string "Hi, do you check out TV at all?\p"

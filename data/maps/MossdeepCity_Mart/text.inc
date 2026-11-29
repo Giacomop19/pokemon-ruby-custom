@@ -12,7 +12,8 @@ MossdeepCity_Mart_Text_MaxRepelLastsLongest:: @ 818D7E7
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:: @ 818D841
 	.string "The NET and DIVE BALLS are rare POKé\n"
-	.string "BALLS that are only made in MOSSDEEP.\p"
+	.string "BALLS that are only made in Petilia\l"
+	.string "Policastro.\p"
 	.string "A NET BALL is effective against\n"
 	.string "BUG-type and WATER-type POKéMON.\p"
 	.string "A DIVE BALL works best on POKéMON at\n"

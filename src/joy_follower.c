@@ -1,4 +1,6 @@
 #include "global.h"
+#include "constants/event_object_movement.h"
+#include "constants/map_types.h"
 #include "constants/maps.h"
 #include "constants/species.h"
 #include "event_data.h"
@@ -7,9 +9,11 @@
 #include "field_weather.h"
 #include "fieldmap.h"
 #include "joy_follower.h"
+#include "link.h"
 #include "metatile_behavior.h"
 #include "palette.h"
 #include "pokemon.h"
+#include "safari_zone.h"
 #include "script.h"
 #include "sprite.h"
 
@@ -66,23 +70,34 @@ static const struct SpriteTemplate sJoyTemplate =
     .callback = SpriteCallbackDummy,
 };
 
-// One sample per pixel keeps the spacing consistent when the player runs or turns.
-static EWRAM_DATA struct Coords16 sJoyTrail[JOY_FOLLOW_DISTANCE + 1] = {0};
+struct JoyTrailPoint
+{
+    struct Coords16 position;
+    u8 elevation;
+};
+
+// Record elevation with each step so Joy changes layers at the same place as the player.
+static EWRAM_DATA struct JoyTrailPoint sJoyTrail[JOY_FOLLOW_DISTANCE + 1] = {0};
 static EWRAM_DATA u8 sJoyTrailHead = 0;
 static EWRAM_DATA u8 sJoySpriteId = MAX_SPRITES;
 static EWRAM_DATA u16 sJoyMap = 0;
 
 static bool8 CanFollowOnMap(u16 map)
 {
-    switch (map)
+    if ((map >= MAP_SINGLE_BATTLE_COLOSSEUM && map <= MAP_LINK_CONTEST_ROOM6)
+     || (map >= MAP_BATTLE_TOWER_ELEVATOR && map <= MAP_BATTLE_TOWER_BATTLE_ROOM)
+     || map == MAP_INSIDE_OF_TRUCK)
+        return FALSE;
+
+    switch (gMapHeader.mapType)
     {
-    case MAP_LITTLEROOT_TOWN:
-    case MAP_ROUTE101:
-    case MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F:
-    case MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F:
-    case MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F:
-    case MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F:
-    case MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB:
+    case MAP_TYPE_TOWN:
+    case MAP_TYPE_CITY:
+    case MAP_TYPE_ROUTE:
+    case MAP_TYPE_UNDERGROUND:
+    case MAP_TYPE_6: // Sea routes with walkable land
+    case MAP_TYPE_INDOOR:
+    case MAP_TYPE_SECRET_BASE:
         return TRUE;
     default:
         return FALSE;
@@ -151,8 +166,9 @@ static bool8 SeedJoyTrail(struct Coords16 player, u8 facing, u8 elevation)
         MoveCoords(directions[i], &dx, &dy);
         for (step = 0; step <= JOY_FOLLOW_DISTANCE; step++)
         {
-            sJoyTrail[step].x = player.x + (JOY_FOLLOW_DISTANCE - step) * dx;
-            sJoyTrail[step].y = player.y + (JOY_FOLLOW_DISTANCE - step) * dy;
+            sJoyTrail[step].position.x = player.x + (JOY_FOLLOW_DISTANCE - step) * dx;
+            sJoyTrail[step].position.y = player.y + (JOY_FOLLOW_DISTANCE - step) * dy;
+            sJoyTrail[step].elevation = elevation;
         }
         sJoyTrailHead = JOY_FOLLOW_DISTANCE;
         return TRUE;
@@ -174,13 +190,15 @@ void UpdateJoyFollower(void)
     struct Sprite *joy = GetJoySprite();
     const struct Sprite *avatar;
     const struct ObjectEvent *playerEvent;
+    const struct JoyTrailPoint *trailPoint;
     struct Coords16 origin, player, oldJoy, position;
     u16 map = ((u8)gSaveBlock1.location.mapGroup << 8) | (u8)gSaveBlock1.location.mapNum;
     s16 dx, dy;
     u8 facing, anim;
     bool8 walking = FALSE;
 
-    if (!CanFollowOnMap(map) || !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_ON_FOOT)
+    if (!CanFollowOnMap(map) || gReceivedRemoteLinkPlayers || GetSafariZoneFlag()
+     || !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_ON_FOOT)
      || ArePlayerFieldControlsLocked() || gPlayerAvatar.preventStep || gPaletteFade.active
      || gPlayerAvatar.objectEventId >= OBJECT_EVENTS_COUNT || gPlayerAvatar.spriteId >= MAX_SPRITES
      || VarGet(VAR_ROUTE101_STATE) < 3 || !HasJoyInParty())
@@ -192,7 +210,10 @@ void UpdateJoyFollower(void)
 
     playerEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     avatar = &gSprites[gPlayerAvatar.spriteId];
-    if (!playerEvent->active || !avatar->inUse || avatar->invisible || avatar->y2 != 0)
+    if (!playerEvent->active || !avatar->inUse || avatar->invisible || avatar->y2 != 0
+     || (playerEvent->heldMovementActive && !playerEvent->heldMovementFinished
+         && playerEvent->movementActionId >= MOVEMENT_ACTION_JUMP_2_DOWN
+         && playerEvent->movementActionId <= MOVEMENT_ACTION_JUMP_2_RIGHT))
     {
         if (joy != NULL)
             DestroySpriteAndFreeResources(joy);
@@ -207,8 +228,8 @@ void UpdateJoyFollower(void)
     if (facing < DIR_SOUTH || facing > DIR_EAST)
         facing = DIR_SOUTH;
 
-    dx = player.x - sJoyTrail[sJoyTrailHead].x;
-    dy = player.y - sJoyTrail[sJoyTrailHead].y;
+    dx = player.x - sJoyTrail[sJoyTrailHead].position.x;
+    dy = player.y - sJoyTrail[sJoyTrailHead].position.y;
     if (joy != NULL && (sJoyMap != map || (dx != 0 && dy != 0) || dx < -4 || dx > 4 || dy < -4 || dy > 4))
     {
         DestroySpriteAndFreeResources(joy);
@@ -239,18 +260,19 @@ void UpdateJoyFollower(void)
     {
         s16 stepX = (dx > 0) - (dx < 0);
         s16 stepY = (dy > 0) - (dy < 0);
-        struct Coords16 sample = sJoyTrail[sJoyTrailHead];
+        struct Coords16 sample = sJoyTrail[sJoyTrailHead].position;
 
-        oldJoy = sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)];
+        oldJoy = sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)].position;
         do
         {
             sample.x += stepX;
             sample.y += stepY;
             sJoyTrailHead = (sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail);
-            sJoyTrail[sJoyTrailHead] = sample;
+            sJoyTrail[sJoyTrailHead].position = sample;
+            sJoyTrail[sJoyTrailHead].elevation = playerEvent->previousElevation;
         } while (sample.x != player.x || sample.y != player.y);
 
-        position = sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)];
+        position = sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)].position;
         if (position.x != oldJoy.x)
             facing = position.x > oldJoy.x ? DIR_EAST : DIR_WEST;
         else if (position.y != oldJoy.y)
@@ -258,11 +280,11 @@ void UpdateJoyFollower(void)
         walking = position.x != oldJoy.x || position.y != oldJoy.y;
     }
 
-    position = sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)];
-    joy->x = origin.x + position.x + 8;
-    joy->y = origin.y + position.y + 8;
-    joy->oam.priority = avatar->oam.priority;
-    SetObjectSubpriorityByZCoord(playerEvent->previousElevation, joy, 2);
+    trailPoint = &sJoyTrail[(sJoyTrailHead + 1) % ARRAY_COUNT(sJoyTrail)];
+    joy->x = origin.x + trailPoint->position.x + 8;
+    joy->y = origin.y + trailPoint->position.y + 8;
+    joy->oam.priority = ZCoordToPriority(trailPoint->elevation);
+    SetObjectSubpriorityByZCoord(trailPoint->elevation, joy, 2);
     anim = facing - DIR_SOUTH + (walking ? 4 : 0);
     StartSpriteAnimIfDifferent(joy, anim);
 }

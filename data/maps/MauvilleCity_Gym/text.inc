@@ -1,8 +1,9 @@
 MauvilleCity_Gym_Text_GymGuideAdvice:: @ 8180815
 	.string "Hey, how's it going, the CHAMPION-\n"
 	.string "bound {PLAYER}?\p"
-	.string "WATTSON, the LEADER of MAUVILLE\n"
-	.string "GYM, uses ELECTRIC-type POKéMON.\p"
+	.string "WATTSON, the LEADER of Isola di Capo\n"
+	.string "Rizzuto GYM, uses ELECTRIC-type\l"
+	.string "POKéMON.\p"
 	.string "If you challenge him with WATER-type\n"
 	.string "POKéMON, he'll zap them! Bzzt!\p"
 	.string "And, he's put in switch-controlled doors\n"
@@ -57,8 +58,8 @@ MauvilleCity_Gym_Text_VivianDefeat:: @ 8180B93
 	.string "I'm shocked by your power!$"
 
 MauvilleCity_Gym_Text_VivianPostBattle:: @ 8180BAE
-	.string "I've heard that MAUVILLE was founded\n"
-	.string "by WATTSON.\p"
+	.string "I've heard that Isola di Capo Rizzuto was\n"
+	.string "founded by WATTSON.\p"
 	.string "He was a TRAINER long before we\n"
 	.string "became TRAINERS.\l"
 	.string "He must know all sorts of things!$"
@@ -73,8 +74,8 @@ MauvilleCity_Gym_Text_WattsonIntro:: @ 8180C32
 	.string "past all my rigged doors?\p"
 	.string "Wahahahah!\n"
 	.string "Now, that is amusing!\p"
-	.string "Then, I, WATTSON, the LEADER of\n"
-	.string "MAUVILLE GYM, shall electrify you!$"
+	.string "Then, I, WATTSON, the LEADER of Isola di\n"
+	.string "Capo Rizzuto GYM, shall electrify you!$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:: @ 8180D64
 	.string "Wahahahah!\n"
@@ -108,9 +109,9 @@ MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:: @ 8180F1D
 	.string "Go forth and endeavor, youngster!$"
 
 MauvilleCity_Gym_Text_GymStatue:: @ 8180F4A
-	.string "MAUVILLE CITY POKéMON GYM$"
+	.string "Isola di Capo Rizzuto POKéMON GYM$"
 
 MauvilleCity_Gym_Text_GymStatueCertified:: @ 8180F64
-	.string "MAUVILLE CITY POKéMON GYM\p"
+	.string "Isola di Capo Rizzuto POKéMON GYM\p"
 	.string "WATTSON'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

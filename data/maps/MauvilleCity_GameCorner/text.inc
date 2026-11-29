@@ -1,5 +1,6 @@
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:: @ 8181C35
-	.string "This is MAUVILLE GAME CORNER.$"
+	.string "This is Isola di Capo Rizzuto GAME\n"
+	.string "CORNER.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:: @ 8181C53
 	.string "Okay, you wanted some COINS for\n"
@@ -97,7 +98,7 @@ MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:: @ 818208E
 	.string "Here, take some COINS!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:: @ 81820DD
-	.string "MAUVILLE has something for\n"
+	.string "Isola di Capo Rizzuto has something for\n"
 	.string "everyone.\p"
 	.string "For me, it's the GAME CORNER.$"
 

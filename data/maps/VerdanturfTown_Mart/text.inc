@@ -13,5 +13,5 @@ VerdanturfTown_Mart_Text_NoStrategyGuidesForContest:: @ 8178240
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:: @ 81782C0
 	.string "The NEST BALL works better on\n"
 	.string "weakened POKéMON.\p"
-	.string "VERDANTURF is the only place you can\n"
+	.string "Cirò is the only place you can\n"
 	.string "buy it.$"

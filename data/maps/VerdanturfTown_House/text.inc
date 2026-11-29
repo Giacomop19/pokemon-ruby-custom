@@ -1,5 +1,5 @@
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:: @ 8178D11
-	.string "Far away, deep in EVER GRANDE CITY,\n"
+	.string "Far away, deep in Capocolonna,\n"
 	.string "is the POKéMON LEAGUE.\p"
 	.string "The TRAINERS who gather there are\n"
 	.string "all frighteningly well skilled.$"

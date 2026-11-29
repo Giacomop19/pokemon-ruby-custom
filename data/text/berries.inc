@@ -103,7 +103,7 @@ Route123_BerryMastersHouse_Text_1C5C66:: @ 81C5C66
 
 Route123_BerryMastersHouse_Text_1C5C83:: @ 81C5C83
 	.string "Be sure to visit the PRETTY PETAL\n"
-	.string "flower shop near RUSTBORO.\p"
+	.string "flower shop near Cutro.\p"
 	.string "Let flowers fill the world!$"
 
 Route123_BerryMastersHouse_Text_1C5CDC:: @ 81C5CDC

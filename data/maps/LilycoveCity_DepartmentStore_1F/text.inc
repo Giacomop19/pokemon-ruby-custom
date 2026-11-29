@@ -1,5 +1,5 @@
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:: @ 818BFB5
-	.string "Welcome to LILYCOVE DEPARTMENT STORE.$"
+	.string "Welcome to Al Gesù DEPARTMENT STORE.$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:: @ 818BFDB
 	.string "Whenever I come to the DEPARTMENT\n"

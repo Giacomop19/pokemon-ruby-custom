@@ -1,5 +1,5 @@
 BattleTower_Lobby_Text_199F2C:: @ 8199F2C
-	.string "Welcome to the BATTLE TOWER!\p"
+	.string "Welcome to Gioia Tauro!\p"
 	.string "Please register with me to enter\n"
 	.string "a BATTLE ROOM.$"
 
@@ -28,7 +28,7 @@ BattleTower_Lobby_Text_19A0A8:: @ 819A0A8
 	.string "I'll direct you to your BATTLE ROOM now.$"
 
 BattleTower_Lobby_Text_19A0D1:: @ 819A0D1
-	.string "The BATTLE TOWER is a facility made\n"
+	.string "Gioia Tauro is a facility made\n"
 	.string "especially for POKéMON battles.\p"
 	.string "Within the TOWER are many BATTLE ROOMS.\p"
 	.string "In each BATTLE ROOM, seven TRAINERS\n"
@@ -151,7 +151,7 @@ BattleTower_Lobby_Text_19A8AE:: @ 819A8AE
 	.string "TRAINER'S CARD.$"
 
 BattleTower_Lobby_Text_19A946:: @ 819A946
-	.string "Once you've entered the BATTLE TOWER,\n"
+	.string "Once you've entered Gioia Tauro,\n"
 	.string "you can't leave until you either lose\l"
 	.string "or you beat seven TRAINERS in a row.\p"
 	.string "You'd best be certain that you're up\n"
@@ -163,7 +163,7 @@ BattleTower_Lobby_Text_19A9EE:: @ 819A9EE
 	.string "Do you realize what you've achieved?\n"
 	.string "You've beaten 50 TRAINERS in a row!\p"
 	.string "Yes, purely magnificent!\p"
-	.string "As the OWNER of the BATTLE TOWER,\n"
+	.string "As the OWNER of Gioia Tauro,\n"
 	.string "let me give you a memento!$"
 
 BattleTower_Lobby_Text_19AAC4:: @ 819AAC4
@@ -172,7 +172,7 @@ BattleTower_Lobby_Text_19AAC4:: @ 819AAC4
 	.string "Do you realize what you've achieved?\n"
 	.string "You've beaten 100 TRAINERS in a row!\p"
 	.string "Yes, absolutely magnificent!\p"
-	.string "As the OWNER of the BATTLE TOWER,\n"
+	.string "As the OWNER of Gioia Tauro,\n"
 	.string "let me give you a memento!$"
 
 BattleTower_Lobby_Text_19ABAA:: @ 819ABAA

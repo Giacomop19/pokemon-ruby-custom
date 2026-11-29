@@ -60,11 +60,11 @@ Route104_Text_16DEB3:: @ 816DEB3
 
 Route104_Text_16DEC8:: @ 816DEC8
 	.string "ROUTE 1O4\n"
-	.string "{0x7C} PETALBURG CITY$"
+	.string "{0x7C} Papanice$"
 
 Route104_Text_16DEE3:: @ 816DEE3
 	.string "ROUTE 1O4\n"
-	.string "{0x79} RUSTBORO CITY$"
+	.string "{0x79} Cutro$"
 
 Route104_Text_16DEFD:: @ 816DEFD
 	.string "PRETTY PETAL FLOWER SHOP$"

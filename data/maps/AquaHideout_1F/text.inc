@@ -32,7 +32,7 @@ AquaHideout_1F_Text_196D46:: @ 8196D46
 	.string "What? What? What do you want with\n"
 	.string "TEAM {EVIL_TEAM}?\p"
 	.string "Our BOSS isn't here!\n"
-	.string "He's on his way to SLATEPORT CITY!\p"
+	.string "He's on his way to Petilia Policastro!\p"
 	.string "... ...\n"
 	.string "Why did he go?\p"
 	.string "Wahaha! Do you really think I'd tell\n"

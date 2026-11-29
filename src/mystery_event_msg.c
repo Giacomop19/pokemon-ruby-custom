@@ -2,7 +2,7 @@
 
 #if ENGLISH
 
-const u8 gText_MysteryEventBerry[] = _("Obtained a {STR_VAR_2} BERRY!\nDad has it at PETALBURG GYM.");
+const u8 gText_MysteryEventBerry[] = _("Obtained a {STR_VAR_2} BERRY!\nDad has it at Papanice GYM.");
 
 const u8 gText_MysteryEventBerryTransform[] = _("The {STR_VAR_1} BERRY transformed into\none {STR_VAR_2} BERRY.");
 
@@ -20,7 +20,7 @@ const u8 gText_MysteryEventFullParty[] = _("Your party is full.\n{STR_VAR_1} cou
 
 const u8 gText_MysteryEventNewTrainer[] = _("A new TRAINER has arrived in HOENN.");
 
-const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived in the\nBATTLE TOWER.");
+const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived at\nGioia Tauro.");
 
 const u8 gText_MysteryEventCantBeUsed[] = _("This data cannot be used in\nthis version.");
 

@@ -22,7 +22,7 @@ VictoryRoad_B2F_Text_OwenDefeat:: @ 819802B
 
 VictoryRoad_B2F_Text_OwenPostBattle:: @ 8198047
 	.string "The rumors I heard, that tough little\n"
-	.string "kid is from PETALBURG CITY.$"
+	.string "kid is from Papanice.$"
 
 VictoryRoad_B2F_Text_CarolineIntro:: @ 8198089
 	.string "You must be getting a little tired.$"

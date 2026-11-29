@@ -31,8 +31,8 @@ Route101_Text_16D191:: @ 816D191
 Route101_Text_16D25E:: @ 816D25E
 	.string "If POKéMON get tired, take them to\n"
 	.string "a POKéMON CENTER.\p"
-	.string "There's a POKéMON CENTER in OLDALE\n"
-	.string "TOWN right close by.$"
+	.string "There's a POKéMON CENTER in Mesoraca\n"
+	.string "right close by.$"
 
 Route101_Text_16D2CB:: @ 816D2CB
 	.string "Wild POKéMON will jump out at you in\n"
@@ -42,4 +42,4 @@ Route101_Text_16D2CB:: @ 816D2CB
 
 Route101_Text_16D349:: @ 816D349
 	.string "ROUTE 101\n"
-	.string "{0x79} OLDALE TOWN$"
+	.string "{0x79} Mesoraca$"

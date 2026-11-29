@@ -1,24 +1,24 @@
 DewfordTown_Text_TinyIslandCommunity:: @ 816B23B
-	.string "DEWFORD TOWN is a tiny island community.\n"
-	.string "If something gets trendy here,\l"
-	.string "everyone picks up on it right away.$"
+	.string "Steccato di Cutro is a tiny island\n"
+	.string "community. If something gets trendy\l"
+	.string "here, everyone picks up on it right away.$"
 
 DewfordTown_Text_TownSign:: @ 816B2A7
-	.string "DEWFORD TOWN\n"
+	.string "Steccato di Cutro\n"
 	.string "“A tiny island in the blue sea.”$"
 
 DewfordTown_Text_GymSign:: @ 816B2D5
-	.string "DEWFORD TOWN POKéMON GYM\n"
+	.string "Steccato di Cutro POKéMON GYM\n"
 	.string "LEADER: BRAWLY\l"
 	.string "“A big wave in fighting!”$"
 
 DewfordTown_Text_HallSign:: @ 816B317
-	.string "DEWFORD HALL\n"
+	.string "Steccato di Cutro HALL\n"
 	.string "“Everyone's information exchange!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:: @ 816B347
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD.\p"
+	.string "We've hit land in Steccato di Cutro.\p"
 	.string "I suppose you're off to deliver that\n"
 	.string "LETTER to, who was it now, STEVEN!$"
 
@@ -26,10 +26,10 @@ DewfordTown_Text_SetSailBackToPetalburg:: @ 816B3BC
 	.string "MR. BRINEY: Have you delivered your\n"
 	.string "LETTER?\p"
 	.string "Or were you meaning to sail back to\n"
-	.string "PETALBURG?$"
+	.string "Papanice?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:: @ 816B417
-	.string "MR. BRINEY: PETALBURG it is, then!\p"
+	.string "MR. BRINEY: Papanice it is, then!\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 
@@ -40,7 +40,7 @@ DewfordTown_Text_GoDeliverIllBeWaiting:: @ 816B471
 Route104_Text_BrineyLandedInDewford:: @ 816B4B5
 Route109_Text_BrineyLandedInDewford:: @ 816B4B5
 	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD!\p"
+	.string "We've hit land in Steccato di Cutro!\p"
 	.string "You just go on and tell me whenever\n"
 	.string "you want to set sail again!$"
 
@@ -50,12 +50,12 @@ DewfordTown_Text_WhereAreWeBound:: @ 816B522
 	.string "Now, my friend, where are we bound?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:: @ 816B57D
-	.string "MR. BRINEY: PETALBURG, is it?\p"
+	.string "MR. BRINEY: Papanice, is it?\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 
 DewfordTown_Text_SlateportWereSettingSail:: @ 816B5D2
-	.string "MR. BRINEY: SLATEPORT, is it?\p"
+	.string "MR. BRINEY: Petilia Policastro, is it?\p"
 	.string "Anchors aweigh!\n"
 	.string "PEEKO, we're setting sail, my darling!$"
 

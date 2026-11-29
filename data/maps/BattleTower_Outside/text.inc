@@ -1,9 +1,9 @@
 BattleTower_Outside_Text_199C6F:: @ 8199C6F
-	.string "BATTLE TOWER\n"
+	.string "Gioia Tauro\n"
 	.string "“Win it all and be the best, TRAINERS!”$"
 
 BattleTower_Outside_Text_199CA4:: @ 8199CA4
-	.string "This is the BATTLE TOWER.\p"
+	.string "This is Gioia Tauro.\p"
 	.string "TRAINERS bring their best-raised\n"
 	.string "POKéMON for elimination-style matches.$"
 
@@ -23,10 +23,10 @@ BattleTower_Outside_Text_199D9D:: @ 8199D9D
 	.string "And where would you like to go?$"
 
 BattleTower_Outside_Text_199DF2:: @ 8199DF2
-	.string "SLATEPORT CITY it is, then!$"
+	.string "Petilia Policastro it is, then!$"
 
 BattleTower_Outside_Text_199E0E:: @ 8199E0E
-	.string "LILYCOVE CITY it is, then!$"
+	.string "Al Gesù it is, then!$"
 
 BattleTower_Outside_Text_199E29:: @ 8199E29
 	.string "Please sail with us another time!$"

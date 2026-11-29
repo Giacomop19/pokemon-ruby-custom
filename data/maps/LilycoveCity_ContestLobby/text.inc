@@ -154,8 +154,8 @@ LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:: @ 8188DDA
 LilycoveCity_ContestLobby_Text_GetContestPassVerdanturf:: @ 8188E47
 	.string "Oh, dear! They still haven't given\n"
 	.string "you a CONTEST PASS?\p"
-	.string "You should go get one in VERDANTURF\n"
-	.string "TOWN right away.\p"
+	.string "You should go get one in Cirò\n"
+	.string "right away.\p"
 	.string "It's such a thrill having others see\n"
 	.string "POKéMON that you've raised with care\l"
 	.string "and love.$"
