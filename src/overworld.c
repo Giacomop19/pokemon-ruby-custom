@@ -25,6 +25,7 @@
 #include "fieldmap.h"
 #include "fldeff_flash.h"
 #include "heal_location.h"
+#include "joy_follower.h"
 #include "link.h"
 #include "load_save.h"
 #include "m4a.h"
@@ -1229,6 +1230,7 @@ static void OverworldBasic(void)
     AnimateSprites();
     CameraUpdate();
     UpdateCameraPanning();
+    UpdateJoyFollower();
     BuildOamBuffer();
     UpdatePaletteFade();
     sub_8072EDC();
