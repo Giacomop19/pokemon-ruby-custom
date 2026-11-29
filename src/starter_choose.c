@@ -2,6 +2,7 @@
 #include "starter_choose.h"
 #include "data2.h"
 #include "decompress.h"
+#include "event_data.h"
 #include "main.h"
 #include "menu.h"
 #include "palette.h"
@@ -237,12 +238,27 @@ static u8 CreatePokemonFrontSprite(u16, u8, u8);
 #define STARTER_PKMN_POS_X 120
 #define STARTER_PKMN_POS_Y 64
 
-//Retrieves one of the available starter Pokemon
-u16 GetStarterPokemon(u16 n)
+static u16 GetOriginalStarterPokemon(u16 selection)
 {
-    if (n > 3)
-        n = 0;
-    return sStarterMons[n];
+    if (selection >= ARRAY_COUNT(sStarterMons))
+        selection = 0;
+    return sStarterMons[selection];
+}
+
+u16 GetStarterPokemon(u16 selection)
+{
+#ifdef RUBY
+    return SPECIES_JOY;
+#else
+    return GetOriginalStarterPokemon(selection);
+#endif
+}
+
+u16 GetPlayerStarterPokemon(void)
+{
+    if (VarGet(VAR_JOY_STARTER))
+        return SPECIES_JOY;
+    return GetOriginalStarterPokemon(VarGet(VAR_STARTER_MON));
 }
 
 static void VblankCallback(void)

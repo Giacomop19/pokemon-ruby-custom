@@ -1611,13 +1611,13 @@ void SpriteCB_CreditsMonBg(struct Sprite *sprite)
 static void DeterminePokemonToShow(void)
 {
     struct CreditsData *creditsData = &sCreditsData;
-    u16 starter = SpeciesToNationalPokedexNum(GetStarterPokemon(VarGet(VAR_STARTER_MON)));
+    u16 starter = SpeciesToNationalPokedexNum(GetPlayerStarterPokemon());
     u16 seenTypesCount;
     u16 page;
     u16 dexNum;
     u16 j;
 
-    for (dexNum = 1, seenTypesCount = 0; dexNum < 386; dexNum++)
+    for (dexNum = 1, seenTypesCount = 0; dexNum <= NATIONAL_DEX_COUNT; dexNum++)
     {
         if (GetSetPokedexFlag(dexNum, 1))
         {
@@ -1626,7 +1626,7 @@ static void DeterminePokemonToShow(void)
         }
     }
 
-    for (dexNum = seenTypesCount; dexNum < 386; dexNum++)
+    for (dexNum = seenTypesCount; dexNum < NATIONAL_DEX_COUNT; dexNum++)
         creditsData->caughtMonIds[dexNum] = 0;
 
     creditsData->numCaughtMon = seenTypesCount;

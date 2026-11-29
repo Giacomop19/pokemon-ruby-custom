@@ -2407,3 +2407,4 @@ const u8 gMonPalette_Joy[] = INCBIN_U8("graphics/pokemon/joy/normal.gbapal.lz");
 const u8 gMonBackPic_Joy[] = INCBIN_U8("graphics/pokemon/joy/back.4bpp.lz");
 const u8 gMonShinyPalette_Joy[] = INCBIN_U8("graphics/pokemon/joy/shiny.gbapal.lz");
 const u8 gMonIcon_Joy[] = INCBIN_U8("graphics/pokemon/joy/icon.4bpp"); // Uses gMonIconPalettes[2].
+const u8 gMonFootprint_Joy[] = INCBIN_U8("graphics/pokemon/joy/footprint.1bpp");

@@ -17,6 +17,12 @@ Route101_Text_16D191:: @ 816D191
 	.string "POKéMON when I was jumped.\p"
 	.string "You saved me.\n"
 	.string "Thanks a lot!\p"
+	.ifdef RUBY
+	.string "I had three different POKéMON.\n"
+	.string "JOY ate the paperwork.\p"
+	.string "Legally speaking, she's the only\n"
+	.string "one available!\p"
+	.endif
 	.string "Oh?\p"
 	.string "Hi, you're {PLAYER}{KUN}!\p"
 	.string "This is not the place to chat, so come\n"

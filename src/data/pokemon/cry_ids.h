@@ -140,7 +140,8 @@ const u16 gSpeciesIdToCryId[] = {
     384, // LATIOS
     385, // JIRACHI
     386, // DEOXYS
-    387  // CHIMECHO
+    387, // CHIMECHO
+    359, // JOY (Poochyena cry)
 };
 
 #endif //POKERUBY_CRY_IDS_H

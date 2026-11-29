@@ -6337,6 +6337,15 @@ static const u8 DexDescription_Deoxys_2[] = _(
     "dieses POKéMON ist sein Gehirn.");
 #endif
 
+static const u8 DexDescription_Joy_1[] = _(
+    "JOY hat keine juristische Ausbildung.\n"
+    "Trotzdem hat sie noch nie einen\n"
+    "Streit verloren. Forscher glauben,");
+
+static const u8 DexDescription_Joy_2[] = _(
+    "dass sie einfach keine anderen\n"
+    "Meinungen gelten lässt.");
+
 const struct PokedexEntry gPokedexEntries[] =
 {
     {
@@ -10982,5 +10991,17 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 290,
         .trainerOffset = 2,
+    },
+    [NATIONAL_DEX_JOY] =
+    {
+        .categoryName = _("GUTE HÜNDIN"),
+        .height = 3,
+        .weight = 30,
+        .descriptionPage1 = DexDescription_Joy_1,
+        .descriptionPage2 = DexDescription_Joy_2,
+        .pokemonScale = 608,
+        .pokemonOffset = -8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
     },
 };

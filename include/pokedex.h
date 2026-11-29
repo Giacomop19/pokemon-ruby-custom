@@ -3,8 +3,8 @@
 
 #include "sprite.h"
 
-#define HOENN_DEX_COUNT 202
-#define NATIONAL_DEX_COUNT 386
+#define HOENN_DEX_COUNT 203
+#define NATIONAL_DEX_COUNT 387
 
 void ResetPokedex(void);
 void ResetPokedexScrollPositions(void);

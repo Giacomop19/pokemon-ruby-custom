@@ -437,7 +437,8 @@ const u16 gSpeciesToHoennPokedexNum[] = // Assigns all species to the Hoenn Dex 
 	HOENN_DEX_LATIOS,          	// SPECIES_LATIOS
 	HOENN_DEX_JIRACHI,         	// SPECIES_JIRACHI
 	HOENN_DEX_DEOXYS,          	// SPECIES_DEOXYS
-	HOENN_DEX_CHIMECHO         	// SPECIES_CHIMECHO
+	HOENN_DEX_CHIMECHO,         	// SPECIES_CHIMECHO
+	HOENN_DEX_JOY,		// SPECIES_JOY
 };
 
 const u16 gSpeciesToNationalPokedexNum[] = // Assigns all species to the National Dex Index (Summary No. for National Dex)
@@ -853,7 +854,8 @@ const u16 gSpeciesToNationalPokedexNum[] = // Assigns all species to the Nationa
 	NATIONAL_DEX_LATIOS,          	// SPECIES_LATIOS
 	NATIONAL_DEX_JIRACHI,         	// SPECIES_JIRACHI
 	NATIONAL_DEX_DEOXYS,          	// SPECIES_DEOXYS
-	NATIONAL_DEX_CHIMECHO         	// SPECIES_CHIMECHO
+	NATIONAL_DEX_CHIMECHO,         	// SPECIES_CHIMECHO
+	NATIONAL_DEX_JOY,		// SPECIES_JOY
 };
 
 const u16 gHoennToNationalOrder[] = // Assigns Hoenn Dex Pokémon (Using National Dex Index)
@@ -1061,6 +1063,7 @@ const u16 gHoennToNationalOrder[] = // Assigns Hoenn Dex Pokémon (Using Nationa
 	NATIONAL_DEX_RAYQUAZA,  	// HOENN_DEX_RAYQUAZA
 	NATIONAL_DEX_JIRACHI,   	// HOENN_DEX_JIRACHI
 	NATIONAL_DEX_DEOXYS,    	// HOENN_DEX_DEOXYS
+	NATIONAL_DEX_JOY,		// HOENN_DEX_JOY
 	NATIONAL_DEX_BULBASAUR,  	// HOENN_DEX_BULBASAUR - Pokémon from here onwards are UNSEEN in the Hoenn Dex.
 	NATIONAL_DEX_IVYSAUR,    	// HOENN_DEX_IVYSAUR
 	NATIONAL_DEX_VENUSAUR,   	// HOENN_DEX_VENUSAUR

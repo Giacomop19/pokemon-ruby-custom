@@ -12827,7 +12827,33 @@ const struct BaseStats gBaseStats[] =
         .safariZoneFleeRate = 0,
         .bodyColor = BODY_COLOR_BLUE,
         .noFlip = FALSE,
-    }
+    },
+    [SPECIES_JOY] =
+    {
+        .baseHP = 80,
+        .baseAttack = 95,
+        .baseDefense = 65,
+        .baseSpeed = 90,
+        .baseSpAttack = 45,
+        .baseSpDefense = 75,
+        .type1 = TYPE_NORMAL,
+        .type2 = TYPE_DARK,
+        .catchRate = 45,
+        .expYield = 120,
+        .evYield_Attack = 1,
+        .evYield_Speed = 1,
+        .item1 = ITEM_NONE,
+        .item2 = ITEM_NONE,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = 70,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroup1 = EGG_GROUP_UNDISCOVERED,
+        .eggGroup2 = EGG_GROUP_UNDISCOVERED,
+        .ability1 = ABILITY_INTIMIDATE,
+        .ability2 = ABILITY_NONE,
+        .bodyColor = BODY_COLOR_BROWN,
+    },
 };
 
 #endif //GUARD_BASE_STATS_H

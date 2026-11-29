@@ -912,6 +912,7 @@ static const u8 *const sMonFootprintTable[] =
     gMonFootprint_Jirachi,
     gMonFootprint_Deoxys,
     gMonFootprint_Chimecho,
+    gMonFootprint_Joy,
     gMonFootprint_Bulbasaur,
 };
 static const u8 sText_ClearTo0[] = _("{CLEAR_TO 0}");
@@ -2002,7 +2003,7 @@ static void SortPokedex(u8 dexMode, u8 sortMode)
     case 0:
         if (vars[1])
         {
-            for (i = 0; i < vars[0]; i++)
+            for (i = 0; i < HOENN_DEX_COUNT - 1; i++)
             {
                 vars[2] = HoennToNationalOrder(i + 1);
                 gPokedexView->pokedexList[i].dexNum = vars[2];
@@ -2010,6 +2011,14 @@ static void SortPokedex(u8 dexMode, u8 sortMode)
                 gPokedexView->pokedexList[i].owned = GetSetPokedexFlag(vars[2], 1);
                 if (gPokedexView->pokedexList[i].seen)
                     gPokedexView->pokemonListCount = i + 1;
+            }
+            // List Joy as soon as she's seen without exposing every later Hoenn slot.
+            if (GetSetPokedexFlag(NATIONAL_DEX_JOY, FLAG_GET_SEEN))
+            {
+                i = gPokedexView->pokemonListCount++;
+                gPokedexView->pokedexList[i].dexNum = NATIONAL_DEX_JOY;
+                gPokedexView->pokedexList[i].seen = TRUE;
+                gPokedexView->pokedexList[i].owned = GetSetPokedexFlag(NATIONAL_DEX_JOY, FLAG_GET_CAUGHT);
             }
         }
         else

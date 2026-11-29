@@ -5389,6 +5389,15 @@ static const u8 DexDescription_Deoxys_2[] = _(
   "chest appears to be its brain.");
 #endif
 
+static const u8 DexDescription_Joy_1[] = _(
+    "Despite possessing no formal legal\n"
+    "qualifications, Joy has never lost\n"
+    "an argument. Scientists believe");
+
+static const u8 DexDescription_Joy_2[] = _(
+    "this is because she refuses to\n"
+    "acknowledge opposing opinions.");
+
 const struct PokedexEntry gPokedexEntries[] =
 {
     {  //Dummy
@@ -9647,5 +9656,17 @@ const struct PokedexEntry gPokedexEntries[] =
         .pokemonOffset = 0,
         .trainerScale = 290,
         .trainerOffset = 2,
+    },
+    [NATIONAL_DEX_JOY] =
+    {
+        .categoryName = _("GOOD GIRL"),
+        .height = 3,
+        .weight = 30,
+        .descriptionPage1 = DexDescription_Joy_1,
+        .descriptionPage2 = DexDescription_Joy_2,
+        .pokemonScale = 608,
+        .pokemonOffset = -8,
+        .trainerScale = 256,
+        .trainerOffset = 0,
     },
 };

@@ -8,7 +8,8 @@ extern const u8 gBirchBagTilemap[];
 extern const u8 gBirchGrassTilemap[];
 extern const u8 gBirchHelpGfx[];
 
-u16 GetStarterPokemon(u16);
+u16 GetStarterPokemon(u16 selection);
+u16 GetPlayerStarterPokemon(void);
 void CB2_ChooseStarter(void);
 
 #endif // GUARD_STARTER_CHOOSE_H
