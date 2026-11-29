@@ -1414,6 +1414,18 @@ static const u8 MoveDescription_PsychoBoost[] = _(
     "Allows a full-power attack,\n"
     "but sharply lowers SP. ATK.");
 
+static const u8 MoveDescription_Bark[] = _(
+    "Barks loudly to lower\n"
+    "the foes' ATTACK.");
+
+static const u8 MoveDescription_Kiss[] = _(
+    "A sloppy kiss that\n"
+    "confuses the target.");
+
+static const u8 MoveDescription_SuperSneeze[] = _(
+    "A gust that may lower\n"
+    "the target's SPEED.");
+
 const u8 * const gMoveDescriptions[] = {
     MoveDescription_Pound,
     MoveDescription_KarateChop,
@@ -1769,4 +1781,7 @@ const u8 * const gMoveDescriptions[] = {
     MoveDescription_WaterPulse,
     MoveDescription_DoomDesire,
     MoveDescription_PsychoBoost,
+    MoveDescription_Bark,
+    MoveDescription_Kiss,
+    MoveDescription_SuperSneeze,
 };

@@ -12850,7 +12850,7 @@ const struct BaseStats gBaseStats[] =
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroup1 = EGG_GROUP_UNDISCOVERED,
         .eggGroup2 = EGG_GROUP_UNDISCOVERED,
-        .ability1 = ABILITY_INTIMIDATE,
+        .ability1 = ABILITY_UNCONDITIONAL_LOYALTY,
         .ability2 = ABILITY_NONE,
         .bodyColor = BODY_COLOR_BROWN,
     },

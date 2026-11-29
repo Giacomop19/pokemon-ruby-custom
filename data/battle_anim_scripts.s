@@ -374,6 +374,9 @@ gBattleAnims_Moves:: @ 81C7168
 	.4byte Move_WATER_PULSE
 	.4byte Move_DOOM_DESIRE
 	.4byte Move_PSYCHO_BOOST
+	.4byte Move_GROWL @ Bark
+	.4byte Move_SWEET_KISS @ Kiss
+	.4byte Move_GUST @ Super Sneeze
 	.4byte PoundCopy
 
 	.align 2

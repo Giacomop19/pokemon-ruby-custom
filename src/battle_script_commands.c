@@ -1767,6 +1767,35 @@ void Unused_ApplyRandomDmgMultiplier(void)
     ApplyRandomDmgMultiplier();
 }
 
+static bool8 TryLoyaltySurvival(void)
+{
+    u8 partyBit;
+    u8 *used;
+    const struct BattlePokemon *target = &gBattleMons[gBattlerTarget];
+
+    if (target->ability != ABILITY_UNCONDITIONAL_LOYALTY
+     || target->hp == 0 || target->hp > gBattleMoveDamage
+     || gBattlerAttacker == gBattlerTarget
+     || (target->status2 & STATUS2_SUBSTITUTE)
+     || (gMoveResultFlags & MOVE_RESULT_NO_EFFECT)
+     || gBattleMoves[gCurrentMove].effect == EFFECT_FALSE_SWIPE
+     || gProtectStructs[gBattlerTarget].endured
+     || gSpecialStatuses[gBattlerTarget].focusBanded)
+        return FALSE;
+
+    used = &gBattleStruct->loyaltyUsed[GET_BATTLER_SIDE(gBattlerTarget)];
+    partyBit = gBitTable[gBattlerPartyIndexes[gBattlerTarget]];
+    if (*used & partyBit)
+        return FALSE;
+
+    *used |= partyBit;
+    gBattleMoveDamage = target->hp - 1;
+    gMoveResultFlags &= ~MOVE_RESULT_ONE_HIT_KO;
+    gMoveResultFlags |= MOVE_RESULT_FOE_ENDURED;
+    RecordAbilityBattle(gBattlerTarget, ABILITY_UNCONDITIONAL_LOYALTY);
+    return TRUE;
+}
+
 static void atk07_adjustnormaldamage(void)
 {
     u8 holdEffect, param;
@@ -1791,7 +1820,7 @@ static void atk07_adjustnormaldamage(void)
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
     }
-    if (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE)
+    if (TryLoyaltySurvival() || (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE))
         goto END;
     if (gBattleMoves[gCurrentMove].effect != EFFECT_FALSE_SWIPE && !gProtectStructs[gBattlerTarget].endured
      && !gSpecialStatuses[gBattlerTarget].focusBanded)
@@ -1840,7 +1869,7 @@ static void atk08_adjustnormaldamage2(void) // The same as 0x7 except it doesn't
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
     }
-    if (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE)
+    if (TryLoyaltySurvival() || (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE))
         goto END;
     if (!gProtectStructs[gBattlerTarget].endured && !gSpecialStatuses[gBattlerTarget].focusBanded)
         goto END;
@@ -5723,7 +5752,7 @@ static void atk69_adjustsetdamage(void) //literally a copy of atk07 except there
         RecordItemEffectBattle(gBattlerTarget, holdEffect);
         gSpecialStatuses[gBattlerTarget].focusBanded = 1;
     }
-    if (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE)
+    if (TryLoyaltySurvival() || (gBattleMons[gBattlerTarget].status2 & STATUS2_SUBSTITUTE))
         goto END;
     if (gBattleMoves[gCurrentMove].effect != EFFECT_FALSE_SWIPE && !gProtectStructs[gBattlerTarget].endured
      && !gSpecialStatuses[gBattlerTarget].focusBanded)
@@ -6078,6 +6107,10 @@ static void atk76_various(void)
             if (i == 4)
                 *choiced_move = 0;
         }
+        break;
+    case VARIOUS_TRY_LOYALTY:
+        if (gMoveResultFlags & MOVE_RESULT_ONE_HIT_KO)
+            TryLoyaltySurvival();
         break;
     }
 

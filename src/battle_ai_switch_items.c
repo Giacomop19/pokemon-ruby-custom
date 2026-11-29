@@ -371,6 +371,8 @@ static bool8 ShouldSwitch(void)
     s32 i;
     s32 availableToSwitch;
 
+    if (gBattleMons[gActiveBattler].ability == ABILITY_UNCONDITIONAL_LOYALTY)
+        return FALSE;
     if (gBattleMons[gActiveBattler].status2 & (STATUS2_WRAPPED | STATUS2_ESCAPE_PREVENTION))
         return FALSE;
     if (gStatuses3[gActiveBattler] & STATUS3_ROOTED)

@@ -3429,6 +3429,7 @@ void BattleStartClearSetData(void)
     for (i = 0; i < 2; i++)
     {
         gSideStatuses[i] = 0;
+        gBattleStruct->loyaltyUsed[i] = 0;
         MEMSET_ALT(&gSideTimers[i], 0, sizeof(struct SideTimer), j, r4);
     }
 
@@ -4333,7 +4334,11 @@ void sub_8012324(void)
                             break;
                         case B_ACTION_SWITCH:
                             gSharedMem[BSTRUCT_OFF(unk16064) + gActiveBattler] = gBattlerPartyIndexes[gActiveBattler];
-                            if (gBattleMons[gActiveBattler].status2 & (STATUS2_WRAPPED | STATUS2_ESCAPE_PREVENTION)
+                            if (gBattleMons[gActiveBattler].ability == ABILITY_UNCONDITIONAL_LOYALTY)
+                            {
+                                BtlController_EmitChoosePokemon(0, (gActiveBattler << 4) | PARTY_ABILITY_PREVENTS, 6, ABILITY_UNCONDITIONAL_LOYALTY, &gSharedMem[BSTRUCT_OFF(unk1606C) + 3 * gActiveBattler + 0]);
+                            }
+                            else if (gBattleMons[gActiveBattler].status2 & (STATUS2_WRAPPED | STATUS2_ESCAPE_PREVENTION)
                                 || gStatuses3[gActiveBattler] & STATUS3_ROOTED)
                             {
                                 BtlController_EmitChoosePokemon(0, 2, 6, ABILITY_NONE, &gSharedMem[BSTRUCT_OFF(unk1606C) + 3 * gActiveBattler + 0]);

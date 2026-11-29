@@ -392,6 +392,7 @@ gUnknown_081FA71F:: @ 81FA71F
 
 	.align 1
 gSoundMovesTable:: @ 81FA724
+	.2byte MOVE_BARK
 	.2byte   0x2D
 	.2byte   0x2E
 	.2byte   0x2F

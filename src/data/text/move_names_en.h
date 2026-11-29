@@ -354,4 +354,7 @@ const u8 gMoveNames[][13] = {
     [MOVE_WATER_PULSE] = _("WATER PULSE"),
     [MOVE_DOOM_DESIRE] = _("DOOM DESIRE"),
     [MOVE_PSYCHO_BOOST] = _("PSYCHO BOOST"),
+    [MOVE_BARK] = _("BARK"),
+    [MOVE_KISS] = _("KISS"),
+    [MOVE_SUPER_SNEEZE] = _("SUPER SNEEZE"),
 };

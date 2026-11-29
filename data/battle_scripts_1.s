@@ -821,6 +821,7 @@ BattleScript_EffectOHKO: @ 81D74E4
 	typecalc
 	jumpifmovehadnoeffect BattleScript_HitFromAtkAnimation
 	tryKO BattleScript_KOFail
+	various TARGET, VARIOUS_TRY_LOYALTY
 	trysetdestinybondtohappen
 	goto BattleScript_HitFromAtkAnimation
 

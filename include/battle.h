@@ -372,7 +372,8 @@ struct BattleStruct /* 0x2000000 */
     /*0x1608C*/ u8 ChosenMoveID[MAX_BATTLERS_COUNT];
     /*0x16090*/ s32 bideDmg;
     /*0x16094*/ u8 stateIdAfterSelScript[4];
-    /*0x16098*/ u8 unk16098[3]; // unused
+    /*0x16098*/ u8 loyaltyUsed[2]; // Party-slot bitmask for each side
+    /*0x1609A*/ u8 unused1609A;
     /*0x1609B*/ u8 castformToChangeInto;
     /*0x1609C*/ u8 atk6C_statetracker;
     /*0x1609D*/ u8 prevSelectedPartySlot;

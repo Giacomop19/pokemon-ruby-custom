@@ -77,3 +77,4 @@ gAbilityNames:: @ 81FA248
 	.string "PANZERHAUT$", 13
 	.string "KAKOPHONY$", 13
 	.string "KLIMASCHUTZ$", 13
+	.string "LOYALITÄT$", 13
