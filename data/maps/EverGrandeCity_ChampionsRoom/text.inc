@@ -51,7 +51,7 @@ EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:: @ 8191305
 	.string "You've beaten the CHAMPION?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:: @ 819134D
-	.string "PROF. ALFONSO: See?\n"
+	.string "PROF. ALIFOX: See?\n"
 	.string "What did I tell you, {RIVAL}?\p"
 	.string "Didn't I tell you that you don't need\n"
 	.string "to worry about {PLAYER}{KUN}?\p"
@@ -67,7 +67,7 @@ EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:: @ 819134D
 	.string "Here, let me see.$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:: @ 81914C6
-	.string "PROF. ALFONSO: Anyways,\n"
+	.string "PROF. ALIFOX: Anyways,\n"
 	.string "congratulations!\p"
 	.string "Now, go proudly into the final room!$"
 

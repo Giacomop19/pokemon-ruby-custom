@@ -134,7 +134,7 @@ const u8 DexText_None[] = _("NONE");
 const u8 DexText_RightPointingTriangle[] = _("▶"); // right pointing triangle
 const u8 DexText_Terminator6[] = _(" ");
 
-const u8 gMenuText_WelcomeToHOFAndDexRating[] = _("Welcome to the HALL OF FAME!$Spotted POKéMON: {STR_VAR_1}!\nOwned POKéMON: {STR_VAR_2}!\pPROF. ALFONSO's POKéDEX rating!\pPROF. ALFONSO: Let's see...\p");
+const u8 gMenuText_WelcomeToHOFAndDexRating[] = _("Welcome to the HALL OF FAME!$Spotted POKéMON: {STR_VAR_1}!\nOwned POKéMON: {STR_VAR_2}!\pPROF. ALIFOX's POKéDEX rating!\pPROF. ALIFOX: Let's see...\p");
 const u8 gMenuText_HOFSaving[] = _("SAVING...\nDON'T TURN OFF THE POWER.");
 const u8 gMenuText_HOFCorrupt[] = _("The HALL OF FAME data is corrupt.");
 const u8 gMenuText_HOFNumber[] = _("HALL OF FAME No. ");
@@ -145,7 +145,7 @@ const u8 gOtherText_Level3[] = _("Lv. ");
 const u8 gOtherText_IDNumber[] = _("IDNo. /");
 const u8 gOtherText_Name[] = _("NAME /");
 const u8 gOtherText_IDNumber2[] = _("IDNo. /");
-const u8 gOtherText_BirchInTrouble[] = _("{HIGHLIGHT WHITE2}{COLOR DARK_GREY}PROF. ALFONSO is in trouble!\nRelease a POKéMON and rescue him!");
+const u8 gOtherText_BirchInTrouble[] = _("{HIGHLIGHT WHITE2}{COLOR DARK_GREY}PROF. ALIFOX is in trouble!\nRelease a POKéMON and rescue him!");
 const u8 gOtherText_DoYouChoosePoke[] = _("{HIGHLIGHT WHITE2}{COLOR DARK_GREY}Do you choose this POKéMON?");
 const u8 gOtherText_Poke[] = _("POKéMON");
 

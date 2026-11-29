@@ -37,7 +37,7 @@ PlayersHouse_1F_Text_ItsOverWeMissedHim:: @ 81725FE
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:: @ 8172644
 	.string "Oh, yes.\n"
 	.string "One of DAD's friends lives in town.\p"
-	.string "PROF. ALFONSO is his name.\p"
+	.string "PROF. ALIFOX is his name.\p"
 	.string "He lives right next door, so you should\n"
 	.string "go over and introduce yourself.$"
 
@@ -46,7 +46,7 @@ PlayersHouse_1F_Text_SeeYouHoney:: @ 81726D2
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:: @ 81726E7
 	.string "MOM: Did you introduce yourself to\n"
-	.string "PROF. ALFONSO?$"
+	.string "PROF. ALIFOX?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:: @ 8172717
 	.string "MOM: How are you doing, {PLAYER}?\n"

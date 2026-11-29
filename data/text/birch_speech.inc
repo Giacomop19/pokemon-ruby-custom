@@ -1,7 +1,7 @@
 gBirchSpeech_Welcome:: @ 81C6D78
 	.string "Hi! Sorry to keep you waiting!\p"
 	.string "Welcome to the world of POKéMON!\p"
-	.string "My name is ALFONSO.\p"
+	.string "My name is ALIFOX.\p"
 	.string "But everyone calls me the POKéMON\n"
 	.string "PROFESSOR.\p$"
 
