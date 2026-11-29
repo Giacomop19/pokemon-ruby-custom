@@ -1309,13 +1309,21 @@ const u8 gUnknown_08E9D8CC[] = INCBIN_U8("graphics/title_screen/pokemon_sapphire
 const u8 gVersionTiles[] = INCBIN_U8("graphics/title_screen/sapphireversion.8bpp.lz");
 const u16 gUnknown_08E9F624[] = INCBIN_U16("graphics/title_screen/logo_sapphire.gbapal");
 // for some reason, the sapphire palette is different even though the visible colors for the logo and version are not
+#elif ENGLISH
+const u8 gUnknown_08E9D8CC[] = INCBIN_U8("graphics/title_screen/law_and_disorder.8bpp.lz");
+const u8 gVersionTiles[] = INCBIN_U8("graphics/title_screen/nicola_edition.8bpp.lz");
+const u16 gUnknown_08E9F624[] = INCBIN_U16("graphics/title_screen/law_and_disorder.gbapal");
 #else
 const u8 gUnknown_08E9D8CC[] = INCBIN_U8("graphics/title_screen/pokemon_ruby.8bpp.lz");
 const u8 gVersionTiles[] = INCBIN_U8("graphics/title_screen/rubyversion.8bpp.lz");
 const u16 gUnknown_08E9F624[] = INCBIN_U16("graphics/title_screen/logo_ruby.gbapal");
 #endif // SAPPHIRE
 
+#if defined(RUBY) && ENGLISH
+const u8 gUnknown_08E9F7E4[] = INCBIN_U8("graphics/title_screen/law_and_disorder_map.bin.lz");
+#else
 const u8 gUnknown_08E9F7E4[] = INCBIN_U8("graphics/unknown/unknown_E9F7E4.bin.lz");
+#endif
 const u16 gPokenavArrowsPalette[] = INCBIN_U16("graphics/pokenav/arrows.gbapal");
 const u16 gUnknown_08E9F988[] = INCBIN_U16("graphics/unknown/unknown_E9F988.gbapal");
 const u8 gPokenavArrow_Gfx[] = INCBIN_U8("graphics/pokenav/arrow2.4bpp");

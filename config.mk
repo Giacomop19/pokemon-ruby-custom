@@ -31,6 +31,9 @@ endif
 ifeq ($(GAME_LANGUAGE), ENGLISH)
   BUILD_NAME := $(BUILD_NAME)
   GAME_CODE  := $(GAME_CODE)E
+  ifeq ($(GAME_VERSION), RUBY)
+    TITLE := LAW&DISORDER
+  endif
 else
 ifeq ($(GAME_LANGUAGE), GERMAN)
   BUILD_NAME := $(BUILD_NAME)_de

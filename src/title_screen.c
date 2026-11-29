@@ -20,10 +20,16 @@
 #define VERSION_BANNER_SHAPE 1
 #define VERSION_BANNER_RIGHT_TILEOFFSET 64
 #define VERSION_BANNER_BYTES 0x1000
+#ifdef RUBY
+#define VERSION_BANNER_LEFT_X (DISPLAY_WIDTH / 2 - 32)
+#define VERSION_BANNER_RIGHT_X (DISPLAY_WIDTH / 2 + 32)
+#define VERSION_BANNER_Y_GOAL 92
+#else
 #define VERSION_BANNER_LEFT_X 98
 #define VERSION_BANNER_RIGHT_X 162
-#define VERSION_BANNER_Y 26
 #define VERSION_BANNER_Y_GOAL 66
+#endif
+#define VERSION_BANNER_Y (VERSION_BANNER_Y_GOAL - 40)
 #define START_BANNER_X DISPLAY_WIDTH / 2
 #elif GERMAN
 #define VERSION_BANNER_SHAPE 0
@@ -38,6 +44,12 @@
 #endif
 #define VERSION_BANNER_Y (VERSION_BANNER_Y_GOAL - 40)
 #define START_BANNER_X DISPLAY_WIDTH / 2 - 2
+#endif
+
+#if defined(RUBY) && ENGLISH
+#define TITLE_LOGO_X_OFFSET 0
+#else
+#define TITLE_LOGO_X_OFFSET (-29)
 #endif
 
 extern u8 gReservedSpritePaletteCount;
@@ -585,7 +597,7 @@ void CB2_InitTitleScreen(void)
         u16 savedIme;
 
         sub_813CE30(0x78, 0x50, 0x100, 0);
-        REG_BG2X = -29 * 256;
+        REG_BG2X = TITLE_LOGO_X_OFFSET * 256;
         REG_BG2Y = -33 * 256;
         REG_WIN0H = 0;
         REG_WIN0V = 0;
