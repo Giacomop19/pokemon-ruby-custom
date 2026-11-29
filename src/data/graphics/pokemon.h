@@ -2401,3 +2401,9 @@ const u8 gMonIcon_UnownExclamationMark[] = INCBIN_U8("graphics/pokemon/unown/ico
 const u8 gMonFrontPic_UnownQuestionMark[] = INCBIN_U8("graphics/pokemon/unown/front_question_mark.4bpp.lz");
 const u8 gMonBackPic_UnownQuestionMark[] = INCBIN_U8("graphics/pokemon/unown/back_question_mark.4bpp.lz");
 const u8 gMonIcon_UnownQuestionMark[] = INCBIN_U8("graphics/pokemon/unown/icon_question_mark.4bpp");
+
+const u8 gMonFrontPic_Joy[] = INCBIN_U8("graphics/pokemon/joy/front.4bpp.lz");
+const u8 gMonPalette_Joy[] = INCBIN_U8("graphics/pokemon/joy/normal.gbapal.lz");
+const u8 gMonBackPic_Joy[] = INCBIN_U8("graphics/pokemon/joy/back.4bpp.lz");
+const u8 gMonShinyPalette_Joy[] = INCBIN_U8("graphics/pokemon/joy/shiny.gbapal.lz");
+const u8 gMonIcon_Joy[] = INCBIN_U8("graphics/pokemon/joy/icon.4bpp"); // Uses gMonIconPalettes[2].

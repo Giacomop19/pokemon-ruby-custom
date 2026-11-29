@@ -2472,6 +2472,11 @@ extern const u8 gMonIcon_UnownQuestionMark[];
 
 extern const u8 gMonIcon_QuestionMark[];
 extern const u8 gMonIcon_Egg[];
+extern const u8 gMonFrontPic_Joy[];
+extern const u8 gMonPalette_Joy[];
+extern const u8 gMonBackPic_Joy[];
+extern const u8 gMonShinyPalette_Joy[];
+extern const u8 gMonIcon_Joy[];
 extern const u16 gMonIconPalettes[][16];
 
 // data/graphics.s
