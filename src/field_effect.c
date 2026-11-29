@@ -32,8 +32,13 @@
 
 EWRAM_DATA s32 gFieldEffectArguments[8] = {0};
 
+#if ENGLISH
+const u32 gSpriteImage_839DC14[] = INCBIN_U32("graphics/birch_speech/alfonso.4bpp");
+const u16 gBirchPalette[16] = INCBIN_U16("graphics/birch_speech/alfonso.gbapal");
+#else
 const u32 gSpriteImage_839DC14[] = INCBIN_U32("graphics/birch_speech/birch.4bpp");
 const u16 gBirchPalette[16] = INCBIN_U16("graphics/birch_speech/birch.gbapal");
+#endif
 const u32 gSpriteImage_839E434[] = INCBIN_U32("graphics/misc/pokeball_glow.4bpp");
 const u16 gFieldEffectObjectPalette4[16] = INCBIN_U16("graphics/field_effect_objects/palettes/04.gbapal");
 const u32 gSpriteImage_839E474[] = INCBIN_U32("graphics/misc/pokecenter_monitor/0.4bpp");

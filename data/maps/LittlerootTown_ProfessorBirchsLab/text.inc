@@ -3,10 +3,10 @@ UnknownString_8173A9D: @ 8173A9D
 	.string "HUMAN & POKéMON COEXISTENCE...\l"
 	.string "POKéMONOLOGY FOR BEGINNERS...\p"
 	.string "It's brimming with books written by\n"
-	.string "PROF. BIRCH.$"
+	.string "PROF. ALFONSO.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork:: @ 8173B29
-	.string "Hunh? PROF. BIRCH?\p"
+	.string "Hunh? PROF. ALFONSO?\p"
 	.string "The PROF's away on fieldwork.\n"
 	.string "Ergo, he isn't here.\p"
 	.string "Oh, let me explain what fieldwork is.\p"
@@ -25,13 +25,13 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork:: @ 8173C88
 	.string "things than read about them here.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:: @ 8173D15
-	.string "PROF. BIRCH is studying the habitats\n"
+	.string "PROF. ALFONSO is studying the habitats\n"
 	.string "and distribution of POKéMON.\p"
 	.string "The PROF enjoys {RIVAL}'s help, too.\n"
 	.string "There's a lot of love there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:: @ 8173D94
-	.string "PROF. BIRCH: So, {PLAYER}{KUN}.\p"
+	.string "PROF. ALFONSO: So, {PLAYER}{KUN}.\p"
 	.string "I've heard so much about you from\n"
 	.string "your father.\p"
 	.string "I've heard that you don't have your\n"
@@ -46,11 +46,11 @@ LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:: @ 8173D94
 	.string "{PLAYER} received the {STR_VAR_1}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:: @ 8173EF8
-	.string "PROF. BIRCH: While you're at it, why not\n"
+	.string "PROF. ALFONSO: While you're at it, why not\n"
 	.string "give a nickname to that {STR_VAR_1}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:: @ 8173F3D
-	.string "PROF. BIRCH: If you work at POKéMON\n"
+	.string "PROF. ALFONSO: If you work at POKéMON\n"
 	.string "and gain experience, I think you'll make\l"
 	.string "a darn good TRAINER.\p"
 	.string "My kid, {RIVAL}, is out on ROUTE 103\n"
@@ -59,23 +59,23 @@ LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:: @ 8173F3D
 	.string "go see {RIVAL}. What do you think?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:: @ 8174015
-	.string "PROF. BIRCH: Great!\n"
+	.string "PROF. ALFONSO: Great!\n"
 	.string "{RIVAL} should be happy, too.\p"
 	.string "Get {RIVAL} to teach you what it\n"
 	.string "means to be a TRAINER.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:: @ 8174075
-	.string "PROF. BIRCH: Oh, don't be that way.\n"
+	.string "PROF. ALFONSO: Oh, don't be that way.\n"
 	.string "You should go meet my kid.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalRoute103:: @ 81740B4
-	.string "PROF. BIRCH: {RIVAL} should be on\n"
+	.string "PROF. ALFONSO: {RIVAL} should be on\n"
 	.string "ROUTE 103 somewhere.\p"
 	.string "If you or your POKéMON get tired,\n"
 	.string "get some rest at home.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex:: @ 817411F
-	.string "PROF. BIRCH: Oh, hi, {PLAYER}{KUN}!\p"
+	.string "PROF. ALFONSO: Oh, hi, {PLAYER}{KUN}!\p"
 	.string "I heard you beat {RIVAL} on\n"
 	.string "your first try. That's excellent!\p"
 	.string "{RIVAL}'s been helping with my research\n"
@@ -90,9 +90,9 @@ LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex:: @ 817422F
 	.string "{PLAYER} received the POKéDEX!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:: @ 8174248
-	.string "PROF. BIRCH: The POKéDEX is a high-tech\n"
-	.string "tool that automatically makes a record\l"
-	.string "of any POKéMON you meet or catch.\p"
+	.string "PROF. ALFONSO: The POKéDEX is a\n"
+	.string "high-tech tool that automatically\l"
+	.string "records any POKéMON you meet or catch.\p"
 	.string "My kid, {RIVAL}, goes everywhere\n"
 	.string "with it.\p"
 	.string "Whenever my kid catches a rare POKéMON\n"
@@ -101,7 +101,7 @@ LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:: @ 8174248
 	.string "doing fieldwork, and shows me.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:: @ 817436C
-	.string "PROF. BIRCH: Countless POKéMON await\n"
+	.string "PROF. ALFONSO: Countless POKéMON await\n"
 	.string "you!\p"
 	.string "Argh, I'm getting the itch to get out\n"
 	.string "and do fieldwork again!$"

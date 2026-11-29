@@ -43,7 +43,7 @@ Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:: @ 819D636
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:: @ 819D68E
 	.string "MECHADOLL 2 QUIZ.\p"
-	.string "In PROF. BIRCH's bag, there were three\n"
+	.string "In PROF. ALFONSO's bag, there were three\n"
 	.string "POKéMON. Which one was at the right?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:: @ 819D6EC

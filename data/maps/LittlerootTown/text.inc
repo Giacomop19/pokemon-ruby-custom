@@ -15,9 +15,9 @@ LittlerootTown_Text_WaitPlayer:: @ 816A8EE
 
 LittlerootTown_Text_WearTheseRunningShoes:: @ 816A8FD
 	.string "MOM: {PLAYER}! {PLAYER}! Did you\n"
-	.string "introduce yourself to PROF. BIRCH?\p"
+	.string "introduce yourself to PROF. ALFONSO?\p"
 	.string "Oh! What an adorable POKéMON!\n"
-	.string "You got it from PROF. BIRCH. How nice!\p"
+	.string "You got it from PROF. ALFONSO. How nice!\p"
 	.string "You're your father's child, all right.\n"
 	.string "You look good together with POKéMON!\p"
 	.string "Here, honey! If you're going out on an\n"
@@ -52,10 +52,10 @@ LittlerootTown_Text_CanUsePCToStoreItems:: @ 816AC00
 	.string "The power of science is staggering!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:: @ 816AC56
-	.string "PROF. BIRCH spends days in his LAB\n"
+	.string "PROF. ALFONSO spends days in his LAB\n"
 	.string "studying, then he'll suddenly go out in\l"
 	.string "the wild to do more research...\p"
-	.string "When does PROF. BIRCH spend time\n"
+	.string "When does PROF. ALFONSO spend time\n"
 	.string "at home?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:: @ 816ACEB
@@ -85,10 +85,10 @@ LittlerootTown_Text_TownSign:: @ 816AE50
 	.string "“A town that can't be shaded any hue.”$"
 
 LittlerootTown_Text_ProfBirchsLab:: @ 816AE87
-	.string "PROF. BIRCH'S POKéMON LAB$"
+	.string "PROF. ALFONSO'S POKéMON LAB$"
 
 LittlerootTown_Text_PlayersHouse:: @ 816AEA1
 	.string "{PLAYER}'s HOUSE$"
 
 LittlerootTown_Text_ProfBirchsHouse:: @ 816AEAC
-	.string "PROF. BIRCH'S HOUSE$"
+	.string "PROF. ALFONSO'S HOUSE$"

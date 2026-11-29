@@ -1,5 +1,5 @@
 gBirchDexRatingText_ComeToShowMePokedex:: @ 81C4449
-	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}!\p"
+	.string "PROF. ALFONSO: Ah, {PLAYER}{KUN}!\p"
 	.string "Have you come to show me how your\n"
 	.string "POKéDEX is coming along?$"
 
