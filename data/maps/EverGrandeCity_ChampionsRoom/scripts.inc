@@ -1,3 +1,5 @@
+#include "constants/map_event_ids.h"
+
 EverGrandeCity_ChampionsRoom_MapScripts:: @ 815B7AF
 	map_script MAP_SCRIPT_ON_TRANSITION, EverGrandeCity_ChampionsRoom_OnTransition
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, EverGrandeCity_ChampionsRoom_OnWarp
@@ -24,6 +26,7 @@ EverGrandeCity_ChampionsRoom_EventScript_EnterRoom:: @ 815B7DE
 	lockall
 	applymovement LOCALID_PLAYER, Common_Movement_WalkUp4
 	waitmovement 0
+	call_if_unset FLAG_CHAMPION_ROOM_FAMILY_CHEERED, EverGrandeCity_ChampionsRoom_EventScript_FamilyCheer
 	delay 40
 	applymovement LOCALID_PLAYER, EverGrandeCity_ChampionsRoom_Movement_PlayerApproachSteven
 	waitmovement 0
@@ -31,6 +34,31 @@ EverGrandeCity_ChampionsRoom_EventScript_EnterRoom:: @ 815B7DE
 	goto EverGrandeCity_ChampionsRoom_EventScript_Steven
 	releaseall
 	end
+
+EverGrandeCity_ChampionsRoom_EventScript_FamilyCheer::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFastestLeft
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_FamilyEncouragement, MSGBOX_DEFAULT
+	closemessage
+	playse SE_APPLAUSE
+	applymovement LOCALID_CHAMPION_ROOM_MP, EverGrandeCity_ChampionsRoom_Movement_CheerRight
+	applymovement LOCALID_CHAMPION_ROOM_LETIZIA, EverGrandeCity_ChampionsRoom_Movement_CheerRight
+	applymovement LOCALID_CHAMPION_ROOM_LUDOVICO, EverGrandeCity_ChampionsRoom_Movement_CheerLeft
+	applymovement LOCALID_CHAMPION_ROOM_ALLY, EverGrandeCity_ChampionsRoom_Movement_CheerRight
+	applymovement LOCALID_CHAMPION_ROOM_SISSI, EverGrandeCity_ChampionsRoom_Movement_CheerLeft
+	waitmovement LOCALID_CHAMPION_ROOM_SISSI
+	msgbox EverGrandeCity_ChampionsRoom_Text_FamilyCheer, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_CHAMPION_ROOM_FAMILY_CHEERED
+	return
+
+EverGrandeCity_ChampionsRoom_Movement_CheerRight::
+	jump_in_place_right
+	step_end
+
+EverGrandeCity_ChampionsRoom_Movement_CheerLeft::
+	jump_in_place_left
+	step_end
 
 EverGrandeCity_ChampionsRoom_Movement_PlayerApproachSteven:: @ 815B802
 	walk_up

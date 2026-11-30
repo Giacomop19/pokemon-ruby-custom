@@ -220,6 +220,11 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mom;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinkBrendan;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LinkMay;
 
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Letizia;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ludovico;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sissi;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ally;
+
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =            &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =         &gObjectEventGraphicsInfo_BrendanMachBike,
@@ -438,7 +443,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_AZURILL] =                   &gObjectEventGraphicsInfo_Azurill,
     [OBJ_EVENT_GFX_MOM] =                       &gObjectEventGraphicsInfo_Mom,
     [OBJ_EVENT_GFX_LINK_BRENDAN] =              &gObjectEventGraphicsInfo_LinkBrendan,
-    [OBJ_EVENT_GFX_LINK_MAY] =                  &gObjectEventGraphicsInfo_LinkMay
+    [OBJ_EVENT_GFX_LINK_MAY] =                  &gObjectEventGraphicsInfo_LinkMay,
+    [OBJ_EVENT_GFX_LETIZIA] =                   &gObjectEventGraphicsInfo_Letizia,
+    [OBJ_EVENT_GFX_LUDOVICO] =                  &gObjectEventGraphicsInfo_Ludovico,
+    [OBJ_EVENT_GFX_SISSI] =                     &gObjectEventGraphicsInfo_Sissi,
+    [OBJ_EVENT_GFX_ALLY] =                      &gObjectEventGraphicsInfo_Ally,
 };
 
 #endif //POKERUBY_OBJECT_EVENT_GRAPHICS_INFO_POINTERS_H

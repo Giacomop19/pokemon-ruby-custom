@@ -1,3 +1,18 @@
+EverGrandeCity_ChampionsRoom_Text_FamilyEncouragement::
+	.string "MP: Look how far you've come, honey.\n"
+	.string "I'm so proud of you!\p"
+	.string "LETIZIA: Did you think I'd miss this?\n"
+	.string "Go show them what you can do!\p"
+	.string "LUDOVICO: One last battle, {PLAYER}!\n"
+	.string "You've got this!\p"
+	.string "SISSI: We'll be right here\n"
+	.string "cheering for you!\p"
+	.string "ALLY: Take a breath, love.\n"
+	.string "Look at you. You made it!$"
+
+EverGrandeCity_ChampionsRoom_Text_FamilyCheer::
+	.string "EVERYONE: GO, {PLAYER}!$"
+
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:: @ 8190F9C
 	.string "STEVEN: Welcome, {PLAYER}{KUN}.\p"
 	.string "I was looking forward to seeing you\n"

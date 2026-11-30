@@ -289,5 +289,9 @@ const u32 gFieldEffectPic_SurfBlob[] = INCBIN_U32("graphics/field_effect_objects
 const u32 gObjectEventPic_QuintyPlump[] = INCBIN_U32("graphics/object_events/pics/people/quinty_plump.4bpp");
 const u16 gObjectEventPalette12[] = INCBIN_U16("graphics/object_events/palettes/12.gbapal");
 const u16 gObjectEventPalette13[] = INCBIN_U16("graphics/object_events/palettes/13.gbapal");
+const u32 gObjectEventPic_Letizia[] = INCBIN_U32("graphics/object_events/pics/people/letizia.4bpp");
+const u32 gObjectEventPic_Ludovico[] = INCBIN_U32("graphics/object_events/pics/people/ludovico.4bpp");
+const u32 gObjectEventPic_Sissi[] = INCBIN_U32("graphics/object_events/pics/people/sissi.4bpp");
+const u32 gObjectEventPic_Ally[] = INCBIN_U32("graphics/object_events/pics/people/ally.4bpp");
 
 #endif //POKERUBY_OBJECT_EVENT_GFX_H

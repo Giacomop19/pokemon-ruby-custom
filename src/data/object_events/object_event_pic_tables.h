@@ -1876,4 +1876,52 @@ const struct SpriteFrameImage gObjectEventPicTable_Mom[] = {
     overworld_frame(gObjectEventPic_Mom, 2, 4, 8),
 };
 
+const struct SpriteFrameImage gObjectEventPicTable_Letizia[] = {
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Letizia, 2, 4, 8),
+};
+
+const struct SpriteFrameImage gObjectEventPicTable_Ludovico[] = {
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Ludovico, 2, 4, 8),
+};
+
+const struct SpriteFrameImage gObjectEventPicTable_Sissi[] = {
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Sissi, 2, 4, 8),
+};
+
+const struct SpriteFrameImage gObjectEventPicTable_Ally[] = {
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Ally, 2, 4, 8),
+};
+
 #endif //POKERUBY_OBJECT_EVENT_PIC_TABLES_H
