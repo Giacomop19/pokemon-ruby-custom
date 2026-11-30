@@ -4085,12 +4085,20 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Azurill = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Mom = {
     .tileTag = 0xffff,
+#if ENGLISH
+    .paletteTag = OBJ_EVENT_PAL_TAG_2,
+#else
     .paletteTag = 0x1106,
+#endif
     .bridgeReflectionPaletteTag = 0x11ff,
     .size = 256,
     .width = 16,
     .height = 32,
+#if ENGLISH
+    .paletteSlot = 4,
+#else
     .paletteSlot = 5,
+#endif
     .shadowSize = SHADOW_SIZE_M,
     .inanimate = FALSE,
     .disableReflectionPaletteLoad = FALSE,

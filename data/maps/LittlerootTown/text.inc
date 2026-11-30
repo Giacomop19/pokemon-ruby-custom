@@ -1,5 +1,5 @@
 LittlerootTown_Text_OurNewHomeLetsGoInside:: @ 816A7C9
-	.string "MOM: {PLAYER}, we're here, honey!\p"
+	.string "MP: {PLAYER}, we're here, honey!\p"
 	.string "It must be tiring riding with our things\n"
 	.string "in the moving truck.\p"
 	.string "Well, this is Kroton.\p"
@@ -11,10 +11,10 @@ LittlerootTown_Text_OurNewHomeLetsGoInside:: @ 816A7C9
 	.string "Let's go inside.$"
 
 LittlerootTown_Text_WaitPlayer:: @ 816A8EE
-	.string "MOM: Wait, {PLAYER}!$"
+	.string "MP: Wait, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:: @ 816A8FD
-	.string "MOM: {PLAYER}! {PLAYER}! Did you\n"
+	.string "MP: {PLAYER}! {PLAYER}! Did you\n"
 	.string "introduce yourself to PROF. ALIFOX?\p"
 	.string "Oh! What an adorable POKéMON!\n"
 	.string "You got it from PROF. ALIFOX. How nice!\p"
@@ -29,7 +29,7 @@ LittlerootTown_Text_SwitchShoesWithRunningShoes:: @ 816AA32
 	.string "RUNNING SHOES.$"
 
 LittlerootTown_Text_ExplainRunningShoes:: @ 816AA5C
-	.string "MOM: {PLAYER}, those shoes came with\n"
+	.string "MP: {PLAYER}, those shoes came with\n"
 	.string "instructions.\p"
 	.string "“Press the B Button while wearing these\n"
 	.string "RUNNING SHOES to run extra-fast!\p"

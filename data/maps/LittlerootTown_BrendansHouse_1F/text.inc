@@ -1,5 +1,5 @@
 PlayersHouse_1F_Text_IsntItNiceInHere:: @ 8172429
-	.string "MOM: See, {PLAYER}?\n"
+	.string "MP: See, {PLAYER}?\n"
 	.string "Isn't it nice in here, too?$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:: @ 8172453
@@ -13,24 +13,24 @@ PlayersHouse_1F_Text_MoversPokemonGoSetClock:: @ 8172453
 	.string "Don't forget to set it!$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:: @ 8172531
-	.string "MOM: Well, {PLAYER}?\p"
+	.string "MP: Well, {PLAYER}?\p"
 	.string "Aren't you interested in seeing your\n"
 	.string "very own room?$"
 
 PlayersHouse_1F_Text_GoSetTheClock:: @ 8172574
-	.string "MOM: {PLAYER}.\p"
+	.string "MP: {PLAYER}.\p"
 	.string "Go set the clock in your room, honey.$"
 
 PlayersHouse_1F_Text_OhComeQuickly:: @ 81725A3
-	.string "MOM: Oh! {PLAYER}, {PLAYER}!\n"
+	.string "MP: Oh! {PLAYER}, {PLAYER}!\n"
 	.string "Quick! Come quickly!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:: @ 81725C9
-	.string "MOM: Look! It's Papanice GYM!\n"
+	.string "MP: Look! It's Papanice GYM!\n"
 	.string "Maybe DAD will be on!$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:: @ 81725FE
-	.string "MOM: Oh... It's over.\p"
+	.string "MP: Oh... It's over.\p"
 	.string "I think DAD was on, but we missed him.\n"
 	.string "Too bad.$"
 
@@ -42,22 +42,22 @@ PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:: @ 8172644
 	.string "go over and introduce yourself.$"
 
 PlayersHouse_1F_Text_SeeYouHoney:: @ 81726D2
-	.string "MOM: See you, honey!$"
+	.string "MP: See you, honey!$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:: @ 81726E7
-	.string "MOM: Did you introduce yourself to\n"
+	.string "MP: Did you introduce yourself to\n"
 	.string "PROF. ALIFOX?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:: @ 8172717
-	.string "MOM: How are you doing, {PLAYER}?\n"
+	.string "MP: How are you doing, {PLAYER}?\n"
 	.string "You look a little tired.\p"
 	.string "I think you should rest a bit.$"
 
 PlayersHouse_1F_Text_TakeCareHoney:: @ 817276B
-	.string "MOM: Take care, honey!$"
+	.string "MP: Take care, honey!$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:: @ 8172782
-	.string "MOM: Oh? Did DAD give you that BADGE?\p"
+	.string "MP: Oh? Did DAD give you that BADGE?\p"
 	.string "Then here's something from your MOM!$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:: @ 81727CD
@@ -115,7 +115,7 @@ PlayersHouse_1F_Text_BetterGetBackToGym:: @ 8172B5E
 	.string "while I'm away.$"
 
 PlayersHouse_1F_Text_DadShouldStayLonger:: @ 8172BBC
-	.string "MOM: That DAD of yours...\p"
+	.string "MP: That DAD of yours...\p"
 	.string "He comes home for the first time in a\n"
 	.string "while, but all he talks about is POKéMON.\p"
 	.string "He should relax and stay a little longer.$"
