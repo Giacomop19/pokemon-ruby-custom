@@ -51,5 +51,6 @@ gBirchSpeech_AreYouReady:: @ 81C7074
 	.string "Take courage, and leap into the\n"
 	.string "world of POKéMON where dreams,\l"
 	.string "adventure, and friendships await!\p"
+	.string "Più spendi, meno spendi\p"
 	.string "Well, I'll be expecting you later.\n"
 	.string "Come see me in my POKéMON LAB.\p$"

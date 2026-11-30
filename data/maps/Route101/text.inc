@@ -15,6 +15,8 @@ Route101_Text_16D191:: @ 816D191
 	.string "PROF. ALIFOX: Whew...\p"
 	.string "I was in the tall grass studying wild\n"
 	.string "POKéMON when I was jumped.\p"
+	.string "That POOCHYENA...\n"
+	.string "tiene nu neurone\p"
 	.string "You saved me.\n"
 	.string "Thanks a lot!\p"
 	.ifdef RUBY

@@ -34,6 +34,7 @@ LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:: @ 8173D94
 	.string "PROF. ALIFOX: So, {PLAYER}{KUN}.\p"
 	.string "I've heard so much about you from\n"
 	.string "your father.\p"
+	.string "Francomano? il mio migliore amico\p"
 	.string "I've heard that you don't have your\n"
 	.string "own POKéMON yet.\p"
 	.string "But the way you battled earlier,\n"
@@ -43,6 +44,9 @@ LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:: @ 8173D94
 	.string "Oh, yes. As thanks for rescuing me,\n"
 	.string "I'd like you to have the POKéMON you\l"
 	.string "used earlier.\p"
+	.ifdef RUBY
+	.string "guarda, c'è Joy\p"
+	.endif
 	.string "{PLAYER} received the {STR_VAR_1}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:: @ 8173EF8
